@@ -4,6 +4,3314 @@
       "bucket1": [
         {
           "industry": "Food, Beverage & FMCG",
+          "headline": "Saffola Masala Oats launches an Instagram micro-drama",
+          "description": "Saffola Masala Oats debuted 'Kuch Light Sa', a micro-drama made for Instagram.",
+          "why_important": "Microdrama built natively for Instagram rather than a vertical app is the next step for the format. Fifth consecutive week a new category has commissioned one.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24744/saffola-masala-oats-debuts-instagram-micro-drama-kuch-light-sa",
+          "date": "2026-12-05",
+          "companies": [
+            {
+              "name": "Saffola",
+              "url": "https://marico.com"
+            },
+            {
+              "name": "Marico",
+              "url": "https://marico.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "BFSI & Fintech",
+          "headline": "Care Health Insurance signs Anil Kumble",
+          "description": "Care Health Insurance launched an advertising campaign featuring Anil Kumble.",
+          "why_important": "Health insurance buys credibility through familiar, trusted faces rather than aspiration. The category's advertising volume is rising with its penetration.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24742/care-health-insurance-launches-ad-campaign-featuring-anil-kumble",
+          "date": "2026-12-05",
+          "companies": [
+            {
+              "name": "Care Health Insurance",
+              "url": "https://www.careinsurance.com"
+            }
+          ],
+          "people": [
+            {
+              "name": "Anil Kumble",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "industry": "Tech, Telecom & Electronics",
+          "headline": "Interbrand's Best Indian Brands crosses ₹12.6 trillion",
+          "description": "Interbrand's Best Indian Brands 2026 valued the table at over ₹12.6 trillion, with eight brands past ₹500 billion.",
+          "why_important": "Brand value tables set internal marketing budgets for the following year. Eight brands past half a trillion rupees is the clearest measure of what Indian brand building now returns.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24736/interbrands-best-indian-brands-2026-crosses-inr126-trillion-as-eight-top-brands-pass-inr500b",
+          "date": "2026-12-05",
+          "companies": [
+            {
+              "name": "Interbrand",
+              "url": "https://www.interbrand.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Tech, Telecom & Electronics",
+          "headline": "Nvidia delays its SEC filing amid probes",
+          "description": "Nvidia delayed its SEC filing amid investigations into Jensen Huang and internal lapses.",
+          "why_important": "The most valuable company in the AI supply chain under governance scrutiny. Anyone whose roadmap assumes cheap compute should be watching.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24738/nvidia-delays-sec-filing-amid-probes-into-jensen-huang-and-internal-lapses",
+          "date": "2026-12-05",
+          "companies": [
+            {
+              "name": "Nvidia",
+              "url": "https://www.nvidia.com"
+            }
+          ],
+          "people": [
+            {
+              "name": "Jensen Huang",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "Raj Kamble launches OpenX Innovation University",
+          "description": "Raj Kamble launched OpenX Innovation University to strengthen India's creator economy.",
+          "why_important": "A senior creative leader building an institution rather than an agency. Second education initiative in the week after the D&AD findings.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24737/raj-kamble-launches-openx-innovation-university-to-strengthen-indias-creator-economy",
+          "date": "2026-12-05",
+          "companies": [
+            {
+              "name": "OpenX Innovation University",
+              "url": null
+            }
+          ],
+          "people": [
+            {
+              "name": "Raj Kamble",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "industry": "Food, Beverage & FMCG",
+          "headline": "Colgate MaxFresh signs Ranveer Singh for morning energy",
+          "description": "Colgate MaxFresh launched a campaign with Ranveer Singh on supercharging morning energy.",
+          "why_important": "Second Colgate platform in two weeks after the Visible White micro-drama. The category leader is buying both celebrity reach and serialised content at once.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24666/ranveer-singh-and-colgate-maxfresh-launch-new-campaign-to-supercharge-morning-energy",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "Colgate-Palmolive India",
+              "url": "https://www.colgatepalmolive.co.in"
+            }
+          ],
+          "people": [
+            {
+              "name": "Ranveer Singh",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "industry": "Beauty & Personal Care",
+          "headline": "GATSBY works with BC Web Wise on Gen Z self-expression",
+          "description": "GATSBY partnered BC Web Wise for a campaign celebrating Gen Z self-expression.",
+          "why_important": "Male grooming keeps growing and keeps buying youth culture rather than product claims. The work has to live on social, not television.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24708/gatsby-partners-with-bc-web-wise-to-celebrate-gen-z-self-expression",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "GATSBY",
+              "url": null
+            },
+            {
+              "name": "BC Web Wise",
+              "url": "https://www.bcwebwise.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "BFSI & Fintech",
+          "headline": "Angel One builds a sonic identity with 'The Sound of Investing'",
+          "description": "Angel One launched 'The Sound of Investing' to establish a sonic brand identity.",
+          "why_important": "Sonic branding matters more as audio and assistants take share of attention. Almost no Indian financial brand owns a sound.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24681/angel-one-launches-the-sound-of-investing-campaign-to-build-a-sonic-identity",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "Angel One",
+              "url": "https://www.angelone.in"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Real Estate & Building Materials",
+          "headline": "L&T Realty repositions on 'Emotion Meets Engineering'",
+          "description": "L&T Realty unveiled a new brand identity with an 'Emotion Meets Engineering' positioning.",
+          "why_important": "A developer with an engineering parent finally using that as the brand idea. Identity resets of this size carry multi-year budgets.",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/lt-realty-unveils-new-brand-identity-with-emotion-meets-engineering-positioning/",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "L&T Realty",
+              "url": "https://www.lntrealty.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Real Estate & Building Materials",
+          "headline": "DRA renews with Rashmika Mandanna before entering Pune",
+          "description": "DRA extended its partnership with Rashmika Mandanna ahead of a Pune market entry.",
+          "why_important": "Developers use celebrity to enter new cities where they have no track record. Market-entry campaigns need local proof as much as a famous face.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24693/dra-extends-partnership-with-rashmika-mandanna-ahead-of-pune-market-entry",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "DRA",
+              "url": null
+            }
+          ],
+          "people": [
+            {
+              "name": "Rashmika Mandanna",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "industry": "Media, Entertainment & Sports",
+          "headline": "A parliamentary panel flags television ratings",
+          "description": "The Parliamentary IT panel flagged TV ratings and reviewed digital and broadcast policy.",
+          "why_important": "Parliamentary attention on measurement usually precedes structural change. How audiences get counted decides where billions in budget land.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24731/parliamentary-it-panel-flags-tv-ratings-reviews-digital-and-broadcast-policy",
+          "date": "2026-12-04",
+          "companies": [],
+          "people": []
+        },
+        {
+          "industry": "Media, Entertainment & Sports",
+          "headline": "Spotify India signs an MoU with the Ministry of Culture",
+          "description": "Spotify India signed a memorandum of understanding with the Ministry of Culture to support folk and classical artists.",
+          "why_important": "Platform-plus-government cultural programmes are large, slow and almost entirely uncontested. They also produce content with genuine credibility.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24721/spotify-india-signs-mou-with-ministry-of-culture-to-back-folk-and-classical-artists",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "Spotify",
+              "url": "https://www.spotify.com"
+            },
+            {
+              "name": "Ministry of Culture",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Media, Entertainment & Sports",
+          "headline": "FWICE flags 70 Pakistani shows on YouTube and challenges safe harbour",
+          "description": "FWICE flagged 70 Pakistani shows on YouTube and challenged safe harbour protections amid the Netflix row.",
+          "why_important": "Industry bodies are now attacking platform immunity directly, not just individual titles. Safe harbour is the foundation of every user-generated platform's ad business.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24710/fwice-flags-70-pakistani-shows-on-youtube-challenges-safe-harbour-amid-netflix-row",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "FWICE",
+              "url": null
+            },
+            {
+              "name": "YouTube",
+              "url": "https://www.youtube.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "BMW appoints McCann its global creative agency",
+          "description": "BMW named McCann as its global creative agency.",
+          "why_important": "One of the largest global creative mandates of the year. Network consolidation at this level reshapes who gets briefed on auto work in every market, India included.",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/bmw-appoints-mccann-as-global-creative-agency/",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "BMW",
+              "url": "https://www.bmw.in"
+            },
+            {
+              "name": "McCann",
+              "url": "https://www.mccann.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "WARC says performance advertisers are absorbing media inflation",
+          "description": "WARC reported that performance advertisers bear the brunt of fragmented media inflation.",
+          "why_important": "Rising costs hit the budgets measured most tightly, which is where cuts land first. The argument for owned and earned reach gets easier to make.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24699/performance-advertisers-bear-brunt-of-fragmented-media-inflation-warc",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "WARC",
+              "url": "https://www.warc.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "The EU flags Meta over scam advertising",
+          "description": "The European Union flagged Meta over scam advertisements under the Digital Services Act.",
+          "why_important": "Regulators are holding platforms responsible for the ads they carry. Brand-safety obligations flow downhill to advertisers next.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24713/eu-flags-meta-over-scam-ads-under-digital-services-act",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "Meta",
+              "url": "https://about.meta.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "Project Worldwide publishes a 'Math of Marketing' CMO study",
+          "description": "Project Worldwide released its inaugural 'Math of Marketing' CMO study.",
+          "why_important": "CMO research is how agencies get into budget conversations early. The findings become the pitch.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24724/project-worldwide-unveils-inaugural-math-of-marketing-cmo-study",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "Project Worldwide",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "Schbang puts a real agency brief in front of 480 students",
+          "description": "Schbang and ATLAS SkillTech University set a live agency brief for 480 students.",
+          "why_important": "Agencies are recruiting through teaching because the pipeline is not arriving ready. Third talent-pipeline story in one week.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24722/schbang-and-atlas-skilltech-university-bring-a-real-agency-brief-to-480-students",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "Schbang",
+              "url": null
+            },
+            {
+              "name": "ATLAS SkillTech University",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "India Influencer Awards is cancelled midway amid overcrowding",
+          "description": "IIGC apologised after the India Influencer Awards 2026 was cancelled midway amid overcrowding and entry chaos.",
+          "why_important": "A creator event collapsing under its own audience is a reputational lesson for anyone running live activations with influencer draw. Crowd planning is brand safety.",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/iigc-apologises-after-india-influencer-awards-2026-cancelled-midway-amid-overcrowding-and-entry-chaos/",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "IIGC",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "E-commerce & Quick Commerce",
+          "headline": "Zomato makes a film about delivery partners with disabilities",
+          "description": "Zomato released a film celebrating the aspirations of delivery partners with disabilities.",
+          "why_important": "Platform brands advertising their workforce rather than their service, in the same week Godrej hosted a disability inclusion summit. Accessibility is becoming a stated brand position rather than a CSR footnote.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24660/zomatos-new-film-celebrates-the-aspirations-of-delivery-partners-with-disabilities",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "Zomato",
+              "url": "https://www.zomato.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Food, Beverage & FMCG",
+          "headline": "India's non-alcoholic ready-to-drink market is forecast at ₹2.56 lakh crore by FY30",
+          "description": "A report put India's non-alcoholic RTD beverage market on track for ₹2.56 lakh crore by FY30.",
+          "why_important": "A market this size pulls in every FMCG major and every quick-commerce platform. Category growth on this scale is what funds the next five years of beverage advertising.",
+          "source_name": "EVENTFAQS",
+          "source_url": "https://in.eventfaqs.com/2026/12/03/indias-non-alcoholic-rtd-beverage-market-to-reach-%e2%82%b92-56-lakh-crore-by-fy30-report/",
+          "date": "2026-12-03",
+          "companies": [],
+          "people": []
+        },
+        {
+          "industry": "Beauty & Personal Care",
+          "headline": "Vaseline and Flipkart Beauty take on sticky lotion",
+          "description": "Vaseline India and Flipkart Beauty released a film about sticky-lotion complaints.",
+          "why_important": "A brand and a retailer co-producing creative is retail media maturing past banner inventory. Platform-funded content is a growing commission type.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24653/vaseline-india-and-flipkart-beauty-tackle-sticky-lotion-woes-in-new-film",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "Vaseline",
+              "url": "https://www.hul.co.in"
+            },
+            {
+              "name": "Flipkart",
+              "url": "https://www.flipkart.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Fashion & Jewellery",
+          "headline": "Myntra's EORS film stages a 'Wardrobe War'",
+          "description": "Myntra unveiled its 'Wardrobe War' End of Reason Sale film with Lakshya and Fatima Sana Shaikh.",
+          "why_important": "EORS is Myntra's single biggest trading event and the film sets the tone for weeks of performance creative. Sale campaigns need volume of cutdowns more than one hero film.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24633/myntra-unveils-wardrobe-war-eors-film-with-lakshya-and-fatima-sana-shaikh",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "Myntra",
+              "url": "https://www.myntra.com"
+            }
+          ],
+          "people": [
+            {
+              "name": "Lakshya",
+              "linkedin_url": null
+            },
+            {
+              "name": "Fatima Sana Shaikh",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "industry": "Fashion & Jewellery",
+          "headline": "Platinum Love Bands finds love in an arranged match",
+          "description": "Platinum Love Bands released a campaign about finding love in an arranged marriage.",
+          "why_important": "Platinum's India work consistently finds tension in modern relationships, which is why it travels. Wedding season gives it a natural buying window.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24664/platinum-love-bands-celebrates-finding-love-in-an-arranged-match",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "Platinum Love Bands",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Fashion & Jewellery",
+          "headline": "Tiramisu opens a sixth Delhi store at Pacific Mall",
+          "description": "Tiramisu entered Delhi's retail landscape with its sixth store at Pacific Mall.",
+          "why_important": "Store openings are a steady content requirement nobody plans for properly. Retail expansion generates a dozen local moments a year.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24663/tiramisu-enters-delhis-fashion-and-retail-landscape-with-its-sixth-store-at-pacific-mall",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "Tiramisu",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "BFSI & Fintech",
+          "headline": "Tata AIG makes a film about planning health early",
+          "description": "Tata AIG launched a MediCare reserve film on early health planning.",
+          "why_important": "Insurers are shifting from fear to foresight, which needs explanation rather than persuasion. Explanatory formats beat film here.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24665/tata-aig-launches-new-medicare-reserve-film-highlighting-early-health-planning",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "Tata AIG",
+              "url": "https://www.tataaig.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Home & Durables",
+          "headline": "Shalimar Paints gives home walls a voice for wedding season",
+          "description": "Shalimar Paints personified home walls in a new wedding campaign film.",
+          "why_important": "Paint is bought before a wedding more than at any other time, and the brand is leaning into the occasion rather than the product. Second Shalimar platform in six weeks.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24657/shalimar-paints-personifies-home-walls-in-new-wedding-campaign-film",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "Shalimar Paints",
+              "url": "https://www.shalimarpaints.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Media, Entertainment & Sports",
+          "headline": "BARC resumes partial playout data as TV ratings await clearance",
+          "description": "BARC began a phased resumption of playout data release while television ratings await MIB approval.",
+          "why_important": "Television trading has been running without full currency, and a partial return is not a fix. Negotiating leverage on TV stays unusually open.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24676/barc-resumes-partial-playout-data-release-in-two-phases-as-tv-ratings-await-mib-nod",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "BARC India",
+              "url": "https://www.barcindia.co.in"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Media, Entertainment & Sports",
+          "headline": "Pay DTH loses 2.5 million subscribers as IPTV reaches 7.15 million",
+          "description": "Pay DTH shed 2.5 million subscribers in Q3 2026 while IPTV grew to 7.15 million.",
+          "why_important": "The distribution shift from satellite to internet television is now measurable quarter on quarter. Inventory and addressability move with it.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24652/pay-dth-loses-25-million-subscribers-in-q3-2026-as-iptv-rises-to-715-million",
+          "date": "2026-12-03",
+          "companies": [],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "Dentsu forecasts India ad spend at $14.5 billion in 2027",
+          "description": "Dentsu projected India's advertising spend to grow 6% to $14.5 billion in 2027, driven by digital, retail media and creator-led commerce.",
+          "why_important": "The forecast names creator-led commerce as a growth driver alongside retail media. That is where next year's incremental budget is going.",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/india-ad-spend-to-grow-6-to-14-5-billion-in-2027-as-digital-retail-media-and-creator-led-commerce-drive-growth-dentsu/",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "Dentsu",
+              "url": "https://www.dentsu.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "Madison World books over ₹350 crore of new business in four months",
+          "description": "Madison World secured new business mandates worth more than ₹350 crore between July and October 2026.",
+          "why_important": "An independent Indian group winning at this scale against the networks. It also confirms COMvergence's read that a third of the market is always in review.",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/madison-world-secures-new-business-mandates-worth-over-%e2%82%b9350-crore-between-july-and-october-2026/",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "Madison World",
+              "url": "https://www.madisonindia.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "Instagram will bar unlabelled realistic AI posts from feeds",
+          "description": "Instagram said it will keep unlabelled realistic AI posts and repeat offender profiles out of feeds.",
+          "why_important": "Distribution now depends on declaring synthetic content. Any brand producing AI-assisted creative needs labelling built into the workflow, not added afterwards.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24642/instagram-to-bar-unlabelled-realistic-ai-posts-and-repeat-profiles-from-feeds",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "Instagram",
+              "url": "https://www.instagram.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "Josy Paul will lead the Cultural Influence jury at D&AD 2027",
+          "description": "Josy Paul was named to lead the Cultural Influence jury at the D&AD Awards 2027, with Suresh Eriyat on Animation Craft.",
+          "why_important": "Second global jury role for Josy Paul in three weeks. Indian creative leaders shaping what global awards reward is a real shift.",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/josy-paul-to-lead-cultural-influence-jury-at-d-suresh-eriyat-named-for-animation-craft/",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "D&AD",
+              "url": "https://www.dandad.org"
+            }
+          ],
+          "people": [
+            {
+              "name": "Josy Paul",
+              "linkedin_url": null
+            },
+            {
+              "name": "Suresh Eriyat",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "Paramount and Warner Bros. Discovery reshuffle South Asia leadership",
+          "description": "In the Paramount-WBD rejig, Arjun Nohwar exited and Nilesh Zaveri took charge of South Asia.",
+          "why_important": "Leadership change at the merged studio decides what gets commissioned in India. The $6 billion synergy target is now being implemented locally.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24671/paramount-wbd-rejig-arjun-nohwar-exits-nilesh-zaveri-takes-charge-of-south-asia",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "Paramount",
+              "url": null
+            },
+            {
+              "name": "Warner Bros. Discovery",
+              "url": "https://wbd.com"
+            }
+          ],
+          "people": [
+            {
+              "name": "Arjun Nohwar",
+              "linkedin_url": null
+            },
+            {
+              "name": "Nilesh Zaveri",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "industry": "Other",
+          "headline": "A blue-cuffed hand starts appearing across Indian cities",
+          "description": "An unbranded blue-cuffed hand began showing up across India's cities ahead of a reveal.",
+          "why_important": "Second unbranded teaser installation in a month after the Carter Road gift box. Teasers only pay if the reveal content is already made, and most brands build the stunt first.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24678/a-blue-cuffed-hand-is-making-its-presence-felt-across-indias-cities",
+          "date": "2026-12-03",
+          "companies": [],
+          "people": []
+        },
+        {
+          "industry": "Food, Beverage & FMCG",
+          "headline": "Kota consumer panel issues notices to brand ambassadors over the Priyagold row",
+          "description": "A Kota consumer panel issued notices to brand ambassadors in connection with the Priyagold dispute.",
+          "why_important": "Celebrities being made respondents in a consumer case changes the risk calculus on endorsement contracts. Second celebrity-liability matter in a week alongside the Salman Khan case.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24613/kota-consumer-panel-issues-notices-to-brand-ambassadors-over-priyagold-row",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "Priyagold",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Beauty & Personal Care",
+          "headline": "Glam21 makes weddings for everyone",
+          "description": "Glam21 launched 'Shaadi Kisi Ki Bhi, Glam SABKA' for the wedding season.",
+          "why_important": "Mass colour cosmetics riding the wedding calendar, which CAIT valued at ₹7.5 lakh crore. The occasion is the entire media plan for this category right now.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24609/glam21-unveils-shaadi-kisi-ki-bhi-glam-sabka-celebrating-the-spirit-of-weddings-for-all",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "Glam21",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Beauty & Personal Care",
+          "headline": "Aveeno Baby explores the parent-baby bond",
+          "description": "Aveeno Baby released a campaign on the instinctive bond between parents and babies.",
+          "why_important": "Baby care sells to anxiety or to instinct, and instinct is the less crowded position. Parent-facing categories need the parent served separately from the product.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24562/aveeno-babys-latest-campaign-explores-the-instinctive-bond-between-parents-and-babies",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "Aveeno",
+              "url": "https://www.kenvue.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Beauty & Personal Care",
+          "headline": "La Pink pushes further into experiential marketing",
+          "description": "La Pink expanded its consumer engagement through experiential marketing.",
+          "why_important": "D2C beauty discovering that sampling in person beats paid social for conversion. Activation content is what makes a single mall day reach beyond it.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24576/la-pink-expands-consumer-engagement-through-experiential-marketing",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "La Pink",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Fashion & Jewellery",
+          "headline": "U.S. Polo Assn. puts Vedika Pinto in winter fashion",
+          "description": "U.S. Polo Assn. launched a contemporary winter fashion campaign with Vedika Pinto.",
+          "why_important": "Winter apparel is a short, sharp category window in North India. Seasonal collections are a recurring, predictable content need.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24572/us-polo-assn-brings-contemporary-winter-fashion-into-focus-with-vedika-pinto",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "U.S. Polo Assn.",
+              "url": "https://www.uspoloassn.in"
+            }
+          ],
+          "people": [
+            {
+              "name": "Vedika Pinto",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "industry": "BFSI & Fintech",
+          "headline": "Admatazz takes Aadhar Housing Finance's social mandate",
+          "description": "Admatazz won the social media mandate for Aadhar Housing Finance.",
+          "why_important": "Affordable housing finance reaches a first-time borrower in vernacular. Social mandates in this segment need volume and local language, not polish.",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/admatazz-bags-social-media-mandate-for-aadhar-housing-finance/",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "Admatazz",
+              "url": null
+            },
+            {
+              "name": "Aadhar Housing Finance",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "BFSI & Fintech",
+          "headline": "Aditya Birla Health Insurance names HyugaLife its nutrition partner",
+          "description": "Aditya Birla Health Insurance named HyugaLife its preferred nutrition partner.",
+          "why_important": "Insurers are building wellness ecosystems to change the relationship from claims to habits. Partnership marketing is the content need that follows.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24607/aditya-birla-health-insurance-names-hyugalife-preferred-nutrition-partner",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "Aditya Birla Health Insurance",
+              "url": null
+            },
+            {
+              "name": "HyugaLife",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Auto & Mobility",
+          "headline": "OSMO puts Renault's Duster Hybrid inside IGI airport",
+          "description": "OSMO partnered Renault India to showcase the new Duster Hybrid at IGI airport.",
+          "why_important": "Airport display is the highest-dwell-time environment available to auto. The car is the media, and the footage is what travels.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24604/osmo-partners-with-renault-india-to-showcase-new-duster-hybrid-at-igi-airport",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "OSMO",
+              "url": null
+            },
+            {
+              "name": "Renault India",
+              "url": "https://www.renault.co.in"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Media, Entertainment & Sports",
+          "headline": "RPSG's Hook Global reaches a million YouTube subscribers in a year",
+          "description": "Hook Global, owned by RPSG, crossed one million YouTube subscribers within a year.",
+          "why_important": "A conglomerate-owned media brand growing this fast on YouTube shows owned channels can scale without a broadcaster. Corporate content arms are becoming publishers.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24588/rpsg-owned-hook-global-hits-one-million-youtube-subscribers-in-a-year",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "Hook Global",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Media, Entertainment & Sports",
+          "headline": "KidZ reaches 21 million unique viewers in India",
+          "description": "KidZ reported reaching 21 million unique viewers in India as it builds its kids entertainment presence.",
+          "why_important": "Kids' content is the most brand-safe inventory in the market and the hardest to buy at scale. Twenty-one million viewers is a real audience.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24616/kidz-fortifies-kids-entertainment-presence-reaches-21-million-unique-viewers-in-india",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "KidZ",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Media, Entertainment & Sports",
+          "headline": "News18 Marathi folds into Network18",
+          "description": "News18 Marathi amalgamated into Network18 effective 1 December.",
+          "why_important": "Regional news consolidation into a single listed entity simplifies who advertisers deal with. Marathi is one of India's largest regional markets.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24584/news18-marathi-amalgamates-into-network18-effective-december-1",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "Network18",
+              "url": "https://www.network18online.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Media, Entertainment & Sports",
+          "headline": "Prasar Bharati extends its DD India news tender deadline",
+          "description": "Prasar Bharati extended the bid deadline for its DD India international news tender.",
+          "why_important": "Public broadcasting's international arm is being rebuilt through outsourced bids. A sizeable production opportunity with a government counterparty.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24601/prasar-bharati-extends-bid-deadline-for-dd-india-international-news-tender",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "Prasar Bharati",
+              "url": "https://prasarbharati.gov.in"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Media, Entertainment & Sports",
+          "headline": "Amazon closes its India Kindle store and shifts buyers to Amazon.com",
+          "description": "Amazon will close its local India Kindle eBook store, moving buyers to Amazon.com.",
+          "why_important": "A global platform withdrawing a local storefront is a reminder that platform presence is not permanent. Publishers built on it have to replatform.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24568/amazon-shifts-india-kindle-store-to-amazoncom-ends-kindle-unlimited",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "Amazon",
+              "url": "https://www.amazon.in"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "MeitY orders platforms to tell users about government takedowns",
+          "description": "MeitY directed social media platforms to disclose government takedown details to affected users.",
+          "why_important": "Transparency on takedowns changes what brands and publishers can expect when content disappears. Useful in any platform-risk conversation.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24617/meity-directs-social-media-platforms-to-disclose-government-takedown-details-to-users",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "MeitY",
+              "url": "https://www.meity.gov.in"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "TRAI tightens telecom quality rules on 5G, coverage and outages",
+          "description": "TRAI introduced stricter telecom quality norms covering 5G, coverage and outages.",
+          "why_important": "Service-quality rules give telcos measurable claims and take away unverifiable ones. Comparative creative in telecom gets riskier and more interesting.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24612/trai-tightens-telecom-quality-rules-with-new-5g-coverage-and-outage-norms",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "TRAI",
+              "url": "https://www.trai.gov.in"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Healthcare & Pharma",
+          "headline": "BigTrunk wins Wellness Forever's social mandate",
+          "description": "BigTrunk Communications won the social media mandate for Wellness Forever.",
+          "why_important": "Pharmacy retail chains are building consumer brands as they scale nationally. Second BigTrunk win in two weeks.",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/bigtrunk-communications-bags-social-media-mandate-for-wellness-forever/",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "BigTrunk Communications",
+              "url": null
+            },
+            {
+              "name": "Wellness Forever",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "BFSI & Fintech",
+          "headline": "RBL Bank refreshes its identity after the Emirates NBD integration",
+          "description": "RBL Bank unveiled a refreshed brand identity following its integration with Emirates NBD Group.",
+          "why_important": "Post-merger rebrands come with multi-year communication budgets and a full asset rebuild. These are large, slow, well-funded briefs.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24525/rbl-bank-unveils-refreshed-brand-identity",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "RBL Bank",
+              "url": "https://www.rblbank.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "BFSI & Fintech",
+          "headline": "Paytm makes two Shih Tzu puppies its chief pawsitivity officers",
+          "description": "Paytm introduced Gold and Silver, two Shih Tzu puppies, as its chief pawsitivity officers.",
+          "why_important": "Mascot-led brand warmth from a fintech is unusual and highly clippable. Low cost, high shareability, and endlessly extendable.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24559/meet-gold-and-silver-the-shih-tzu-puppies-winning-hearts-as-paytms-chief-pawsitivity-officers",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "Paytm",
+              "url": "https://paytm.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Auto & Mobility",
+          "headline": "Nawgati signs Anubhav Singh Bassi and targets 25 million users",
+          "description": "Nawgati appointed comedian Anubhav Singh Bassi brand ambassador, targeting 25 million users in two years.",
+          "why_important": "A fuel-discovery app using a stand-up comedian is a bet that utility apps grow on personality. Comedy talent is still underpriced relative to film celebrity.",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/nawgati-appoints-anubhav-singh-bassi-as-brand-ambassador-targets-25-million-users-in-two-years/",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "Nawgati",
+              "url": null
+            }
+          ],
+          "people": [
+            {
+              "name": "Anubhav Singh Bassi",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "industry": "Home & Durables",
+          "headline": "Miniklub and Social Panga launch 'Parental Intelligence'",
+          "description": "Miniklub and Social Panga unveiled the 'PI (Parental Intelligence)' campaign on happy parenting.",
+          "why_important": "Kidswear advertising to parent identity rather than child need. The joke is the mechanic, which makes it travel on social.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24526/miniklub-social-panga-unveil-pi-parental-intelligence-campaign-celebrating-happy-parenting",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "Miniklub",
+              "url": null
+            },
+            {
+              "name": "Social Panga",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Tech, Telecom & Electronics",
+          "headline": "Snapdeal expands SlayClan toward one lakh creators",
+          "description": "Snapdeal expanded its SlayClan programme, planning to onboard one lakh creators in six months.",
+          "why_important": "A hundred thousand creators is an operations problem, not a marketing one. Programmes at this scale need tooling, management and content throughput nobody has in-house.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24505/snapdeal-expands-slayclan-plans-to-onboard-1-lakh-creators-in-six-months",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "Snapdeal",
+              "url": "https://www.snapdeal.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Media, Entertainment & Sports",
+          "headline": "Pocket FM takes over Mumbai billboards for its writers",
+          "description": "Pocket FM ran a Mumbai billboard takeover spotlighting its audio drama writers.",
+          "why_important": "An audio platform advertising its writers rather than its shows is a talent-acquisition campaign in public. Creator supply is the constraint in serialised audio.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24508/pocket-fm-takes-over-mumbai-billboards-to-spotlight-audio-drama-writers",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "Pocket FM",
+              "url": "https://www.pocketfm.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Media, Entertainment & Sports",
+          "headline": "Microdrama now reaches 76 million Indians, says Kantar",
+          "description": "A Kantar report put microdrama's reach at 76 million Indians as a new media touchpoint.",
+          "why_important": "The format now has third-party measurement, which is what media planners were waiting for. Every microdrama commission from here can be defended with a number.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24530/microdrama-reaches-76-million-indians-as-new-media-touchpoint-kantar-report",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "Kantar",
+              "url": "https://www.kantar.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Media, Entertainment & Sports",
+          "headline": "Pakistan's regulator asks Netflix to suspend Indian content",
+          "description": "Pakistan's regulator asked Netflix to suspend Indian entertainment content in a reciprocal move.",
+          "why_important": "Content nationalism is now running in both directions and streamers are caught between regulators. Regional slate planning gets harder.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24509/pakistan-regulator-asks-netflix-to-suspend-indian-entertainment-content-in-reciprocal-move",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "Netflix",
+              "url": "https://www.netflix.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "Allahabad High Court seeks answers from Google, Meta and music streamers",
+          "description": "The Allahabad High Court sought responses from Google, Meta and music streaming services over obscene songs.",
+          "why_important": "Music catalogues on streaming platforms are now a content-liability question. Brands using licensed music in campaigns should note where the risk sits.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24538/allahabad-hc-seeks-responses-from-google-meta-and-music-streamers-over-obscene-songs",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "Google",
+              "url": "https://www.google.com"
+            },
+            {
+              "name": "Meta",
+              "url": "https://about.meta.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "TRAI overhauls interconnection rules",
+          "description": "TRAI reworked interconnection norms, cutting domestic fees and raising the international termination cap.",
+          "why_important": "Interconnection economics decide what telcos can afford to spend on acquisition. Marketing budgets in telecom follow regulatory margin.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24510/trai-overhauls-interconnection-norms-cuts-domestic-fees-and-hikes-itc-cap",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "TRAI",
+              "url": "https://www.trai.gov.in"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "AAAI briefs the industry on reviving the Indian Readership Survey",
+          "description": "AAAI hosted an executive briefing on the revival of the Indian Readership Survey.",
+          "why_important": "Print has had no credible currency for years, which is partly why government rates prop it up. A working IRS would change how print is bought.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24554/aaai-convenes-industry-leaders-hosts-executive-briefing-on-indian-readership-survey",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "AAAI",
+              "url": "https://www.aaaindia.org"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "A D&AD report finds entry-level creative jobs outpacing education",
+          "description": "A D&AD report found entry-level creative roles are evolving faster than education can keep up.",
+          "why_important": "The skills gap at the bottom of the industry is now documented. Training is becoming a commercial opportunity rather than a nice-to-have.",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/dad-report-finds-entry-level-creative-jobs-evolving-faster-than-education-can-keep-up/",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "D&AD",
+              "url": "https://www.dandad.org"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "ICC creates a dedicated Content Creator Specialist role",
+          "description": "The ICC formalised its creator strategy with a dedicated Content Creator Specialist position.",
+          "why_important": "A global sports body hiring specifically for creator content means the discipline has a permanent seat. Rights holders are becoming publishers.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24507/icc-formalises-creator-strategy-with-dedicated-content-creator-specialist-role",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "ICC",
+              "url": "https://www.icc-cricket.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "Verve Media takes Highway Hub's social mandate",
+          "description": "Verve Media won the social media mandate for Highway Hub.",
+          "why_important": "Highway retail and hospitality is a category with real footfall and almost no brand communication. Small mandates, consistent content need.",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/verve-media-bags-social-media-mandate-for-highway-hub/",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "Verve Media",
+              "url": null
+            },
+            {
+              "name": "Highway Hub",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "McDonald's drives 200 million impressions with Amazon MX Player",
+          "description": "McDonald's generated over 200 million impressions for its Korean-inspired menu with Amazon MX Player.",
+          "why_important": "Free ad-supported streaming delivering impressions at this volume makes it a mass medium in India. Cheap reach with brand-safe inventory.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24473/mcdonalds-drives-200-million-impressions-for-korean-inspired-menu-with-amazon-mx-player",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "McDonald's India",
+              "url": "https://www.mcdonaldsindia.com"
+            },
+            {
+              "name": "Amazon",
+              "url": "https://www.amazon.in"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Energy & Industrial",
+          "headline": "Emami Group plans a ₹2,000 crore move into compressed biogas",
+          "description": "Emami Group entered the renewable compressed biogas sector with a planned ₹2,000 crore investment.",
+          "why_important": "An FMCG group diversifying into energy needs an entirely new corporate narrative. Diversification is reliably followed by brand work.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24529/emami-group-enters-renewable-compressed-biogas-sector-plans-inr2000-crore-investment",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "Emami",
+              "url": "https://www.emamiltd.in"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Education",
+          "headline": "neOwn launches a Young Voices Championship",
+          "description": "neOwn launched the Young Voices Championship.",
+          "why_important": "Youth competition formats are owned IP with a built-in annual calendar. Education brands under-use them.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24556/neown-launches-young-voices-championship",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "neOwn",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Food, Beverage & FMCG",
+          "headline": "CLEAR Premium Water signs Hrithik Roshan",
+          "description": "CLEAR Premium Water launched 'Paani Ho Toh CLEAR' featuring Hrithik Roshan.",
+          "why_important": "A premium water brand buying a top-tier face in the week Bisleri faces prosecution. Challengers move fastest when the leader's trust is in question.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24435/clear-premium-water-launches-new-paani-ho-toh-clear-campaign-featuring-hrithik-roshan",
+          "date": "2026-11-30",
+          "companies": [
+            {
+              "name": "CLEAR Premium Water",
+              "url": null
+            }
+          ],
+          "people": [
+            {
+              "name": "Hrithik Roshan",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "industry": "Food, Beverage & FMCG",
+          "headline": "MuscleBlaze returns to Naruto for a second collaboration",
+          "description": "MuscleBlaze launched MuscleBlaze × Naruto 2.0, building on its first anime collaboration.",
+          "why_important": "Anime licensing works well enough in India for a sports nutrition brand to repeat it. Netflix launched an anime hub the same week, so the audience is being formalised.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24446/muscleblaze-x-naruto-20-building-on-the-success-of-the-first-collaboration",
+          "date": "2026-11-30",
+          "companies": [
+            {
+              "name": "MuscleBlaze",
+              "url": "https://www.muscleblaze.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Food, Beverage & FMCG",
+          "headline": "Rajasthan High Court stays the consumer case against Salman Khan over a Rajshree ad",
+          "description": "The Rajasthan High Court stayed a consumer case against Salman Khan relating to a Rajshree advertisement.",
+          "why_important": "Surrogate and pan masala endorsements are being tested in court. Any brand using celebrity for a restricted category should be reading the outcome.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24461/rajasthan-hc-stays-consumer-case-against-salman-khan-over-rajshree-ad",
+          "date": "2026-11-30",
+          "companies": [],
+          "people": [
+            {
+              "name": "Salman Khan",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "industry": "Fashion & Jewellery",
+          "headline": "JK Tyre and Ludic take motorsport style to the street",
+          "description": "JK Tyre partnered Ludic on a collection translating motorsport into streetwear.",
+          "why_important": "A tyre brand making apparel is a licensing play for brand heat it cannot buy with product advertising. Merchandise is the cheapest route into culture.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24481/from-speedways-to-sidewalks-jk-tyre-x-ludic-redefine-motorsport-style",
+          "date": "2026-11-30",
+          "companies": [
+            {
+              "name": "JK Tyre",
+              "url": "https://www.jktyre.com"
+            },
+            {
+              "name": "Ludic",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "BFSI & Fintech",
+          "headline": "Groww overtakes Zerodha in F&O brokerage",
+          "description": "Groww overtook Zerodha to lead India's futures and options brokerage market.",
+          "why_important": "Market leadership changing hands in retail broking after years of heavy brand spending. It validates the category's marketing-led growth model.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24447/groww-overtakes-zerodha-to-lead-indias-fo-brokerage-market",
+          "date": "2026-11-30",
+          "companies": [
+            {
+              "name": "Groww",
+              "url": "https://groww.in"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Media, Entertainment & Sports",
+          "headline": "Prime Video makes a Phulera tourism film with Kevin Pietersen",
+          "description": "Prime Video launched a Panchayat tourism film for Phulera starring Kevin Pietersen.",
+          "why_important": "Fictional-place tourism marketing is a genuinely novel use of a streaming IP. It also shows how far Panchayat's equity now reaches.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24491/prime-video-launches-panchayats-phulera-tourism-film-starring-kevin-pietersen",
+          "date": "2026-11-30",
+          "companies": [
+            {
+              "name": "Prime Video",
+              "url": "https://www.primevideo.com"
+            }
+          ],
+          "people": [
+            {
+              "name": "Kevin Pietersen",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "industry": "Media, Entertainment & Sports",
+          "headline": "Sony LIV and L'Oréal Paris drive an eightfold rise in women's Shark Tank entries",
+          "description": "Sony LIV and L'Oréal Paris reported an 8x increase in women's applications for Shark Tank India season 6.",
+          "why_important": "A measurable behavioural outcome from a brand partnership, which is rare and quotable. Purpose work with a number attached is the most sellable kind.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24474/sony-liv-loral-paris-drive-8x-jump-in-womens-shark-tank-india-6-entries",
+          "date": "2026-11-30",
+          "companies": [
+            {
+              "name": "Sony LIV",
+              "url": "https://www.sonyliv.com"
+            },
+            {
+              "name": "L'Oreal",
+              "url": "https://www.loreal.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "Omnicom India launches Effectiveness Dialogues with Les Binet",
+          "description": "Omnicom India launched Effectiveness Dialogues in India, with Les Binet headlining the first edition.",
+          "why_important": "Effectiveness thinking arriving as a formal industry programme is overdue in India. It also gives agencies a language for defending brand budgets.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24497/omnicom-india-launches-effectiveness-dialogues-in-india-les-binet-to-headline-inaugural-edition",
+          "date": "2026-11-30",
+          "companies": [
+            {
+              "name": "Omnicom Media Group",
+              "url": "https://www.omnicommediagroup.com"
+            }
+          ],
+          "people": [
+            {
+              "name": "Les Binet",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "Bosch reports 72% higher return on ad spend using Amazon DSP",
+          "description": "Bosch achieved 72% higher ROAS with Amazon DSP's AI-powered advertising tools.",
+          "why_important": "Platform-published case studies are how retail media sells itself to B2B advertisers. A number this large will be quoted in every DSP pitch.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24472/bosch-achieves-72-higher-roas-with-amazon-dsps-ai-powered-advertising-solutions",
+          "date": "2026-11-30",
+          "companies": [
+            {
+              "name": "Bosch",
+              "url": "https://www.bosch.in"
+            },
+            {
+              "name": "Amazon",
+              "url": "https://www.amazon.in"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "X rolls out parental supervision for teenagers",
+          "description": "X launched parental supervision tools for teens aged 13 to 17.",
+          "why_important": "Third platform in a month restricting how teen audiences can be reached. Youth-targeted plans keep losing addressable inventory.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24463/x-rolls-out-parental-supervision-tools-for-teens-aged-13-to-17",
+          "date": "2026-11-30",
+          "companies": [
+            {
+              "name": "X",
+              "url": "https://x.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "Be Positive 24 takes Agency of the Year at the Pepper Awards",
+          "description": "Be Positive 24 was named Agency of the Year at the Pepper Awards 2026, with Malayala Manorama also winning big.",
+          "why_important": "Regional award circuits are where mid-market agencies build credentials. Worth knowing who is winning outside the national shows.",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/be-positive-24-emerges-as-agency-of-the-year-at-pepper-awards-2026/",
+          "date": "2026-11-30",
+          "companies": [
+            {
+              "name": "Be Positive 24",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "industry": "Adtech, Agencies & Regulation",
+          "headline": "AAAI turns Colaba into a creative classroom",
+          "description": "AAAI and Josy Paul ran 'The Art of Noticing' as a creative immersion through Colaba.",
+          "why_important": "The industry body delivered the craft programme it announced a fortnight ago. Training is becoming AAAI's main activity alongside policy.",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/aaai-and-josy-paul-turn-colaba-into-a-creative-classroom-through-the-art-of-noticing/",
+          "date": "2026-11-30",
+          "companies": [
+            {
+              "name": "AAAI",
+              "url": "https://www.aaaindia.org"
+            }
+          ],
+          "people": [
+            {
+              "name": "Josy Paul",
+              "linkedin_url": null
+            }
+          ]
+        }
+      ],
+      "bucket2": [
+        {
+          "headline": "Kedaara Capital invests in Mosaic Wellness",
+          "description": "Kedaara Capital invested in Mosaic Wellness as the consumer health company reported ₹1,259 crore FY26 revenue.",
+          "why_important": "A ₹1,259 crore D2C consumer health business taking growth capital. Funded D2C at this scale buys content volume, not campaigns.",
+          "region": "India",
+          "deal_value": "Not disclosed",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/kedaara-capital-invests-in-mosaic-wellness-as-consumer-health-company-posts-%e2%82%b91259-crore-fy26-revenue/",
+          "date": "2026-12-05",
+          "companies": [
+            {
+              "name": "Kedaara Capital",
+              "url": null
+            },
+            {
+              "name": "Mosaic Wellness",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "Eternal completes its Mygate stake acquisition via an Adonmo share swap",
+          "description": "Eternal completed the acquisition of a stake in Mygate through an Adonmo share swap.",
+          "why_important": "Gated-community access plus in-car advertising gives Eternal a physical data and media network. Residential and mobility inventory is a new addressable surface.",
+          "region": "India",
+          "deal_value": "Not disclosed",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24723/eternal-completes-mygate-stake-acquisition-in-adonmo-share-swap",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "Eternal",
+              "url": "https://www.eternal.com"
+            },
+            {
+              "name": "Mygate",
+              "url": null
+            },
+            {
+              "name": "Adonmo",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "Shalimar Paints clears the exchange hurdle for its Infra.Market merger",
+          "description": "Shalimar Paints received exchange approval for an Infra.Market share swap ahead of their merger.",
+          "why_important": "A heritage paint brand merging into a building materials platform. Brand architecture decisions follow, and the paint brand's campaign spend is already running.",
+          "region": "India",
+          "deal_value": "Not disclosed",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24727/shalimar-paints-gets-exchange-nod-for-inframarket-share-swap-ahead-of-merger",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "Shalimar Paints",
+              "url": "https://www.shalimarpaints.com"
+            },
+            {
+              "name": "Infra.Market",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "Flo enters telemedicine by acquiring Elektra Health",
+          "description": "Flo acquired Elektra Health to launch Flo Clinic and enter telemedicine.",
+          "why_important": "A women's health app buying clinical capability turns an information product into a care product. The marketing claims change entirely when a service is regulated.",
+          "region": "Global",
+          "deal_value": "Not disclosed",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24696/flo-enters-telemedicine-with-flo-clinic-acquires-elektra-health",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "Flo",
+              "url": null
+            },
+            {
+              "name": "Elektra Health",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "Jio Platforms and Accenture form a $480 million AI joint venture",
+          "description": "Jio Platforms and Accenture announced a $480 million joint venture to build enterprise AI solutions.",
+          "why_important": "India's largest digital platform pairing with a global consultancy on enterprise AI. It sets up a domestic alternative to the global cloud and AI vendors.",
+          "region": "India",
+          "deal_value": "$480 million",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24643/jio-platforms-accenture-announce-480-million-ai-joint-venture-to-develop-enterprise-solutions",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "Jio Platforms",
+              "url": "https://www.jio.com"
+            },
+            {
+              "name": "Accenture",
+              "url": "https://www.accenture.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "Foodlink F&B Holdings debuts on the BSE and NSE",
+          "description": "Foodlink F&B Holdings marked its stock market debut with a bell-ringing ceremony at the BSE and NSE.",
+          "why_important": "A catering and events business going public puts the wedding and hospitality economy on the exchange. Public scrutiny of this sector is new.",
+          "region": "India",
+          "deal_value": "Not disclosed",
+          "source_name": "EVENTFAQS",
+          "source_url": "https://in.eventfaqs.com/2026/12/03/foodlink-fb-holdings-marks-stock-market-debut-with-bell-ringing-ceremony-at-bse-and-nse/",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "Foodlink F&B Holdings",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "Nielsen closes its $2.15 billion DoubleVerify acquisition",
+          "description": "Nielsen completed an all-cash acquisition of DoubleVerify valued at about $2.15 billion.",
+          "why_important": "Measurement and verification are consolidating into one company, which decides how digital advertising gets graded. Every brand-safety and attention metric now runs through fewer hands.",
+          "region": "Global",
+          "deal_value": "$2.15 billion",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24528/nielsen-closes-215-billion-all-cash-acquisition-of-doubleverify",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "Nielsen",
+              "url": "https://www.nielsen.com"
+            },
+            {
+              "name": "DoubleVerify",
+              "url": "https://doubleverify.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "Marico raises its Cosmix Wellness stake to 80%",
+          "description": "Marico increased its holding in Cosmix Wellness to 80% with a ₹113.65 crore investment.",
+          "why_important": "Third Marico acquisition in a month after Bonorizon. The group is assembling a wellness portfolio that will each need launch work twelve months out.",
+          "region": "India",
+          "deal_value": "₹113.65 crore",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24533/marico-raises-stake-in-cosmix-wellness-to-80-with-rs-11365-crore-investment",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "Marico",
+              "url": "https://marico.com"
+            },
+            {
+              "name": "Cosmix Wellness",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "Mafatlal Industries lists on the NSE",
+          "description": "Mafatlal Industries listed on the NSE under the symbol MAFATIND.",
+          "why_important": "A listed textile group has to justify brand investment to public shareholders. It also follows a run of senior appointments at the company.",
+          "region": "India",
+          "deal_value": "Not disclosed",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24475/mafatlal-industries-lists-on-nse-under-symbol-mafatind",
+          "date": "2026-11-30",
+          "companies": [
+            {
+              "name": "Mafatlal Industries",
+              "url": null
+            }
+          ],
+          "people": []
+        }
+      ],
+      "bucket3": [
+        {
+          "headline": "Aachi Malay Masala adds six products in Malaysia",
+          "description": "Aachi Malay Masala expanded its international footprint with six new products in Malaysia.",
+          "why_important": "Indian food brands exporting to diaspora markets need content made for two audiences. A growing, under-served brief type.",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/aachi-malay-masala-expands-international-footprint-with-six-new-products-in-malaysia/",
+          "date": "2026-12-05",
+          "companies": [
+            {
+              "name": "Aachi Malay Masala",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "JSW Motors debuts with the JSW Combat plug-in hybrid",
+          "description": "JSW Motors made its market debut with the JSW Combat, a plug-in hybrid SUV.",
+          "why_important": "A new Indian automaker shipping its first product a week after revealing its identity. Launch-phase brands need everything built at once.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24690/jsw-motors-makes-debut-with-plug-in-hybrid-suv-jsw-combat",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "JSW",
+              "url": "https://www.jsw.in"
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "Taco Bell brings its Global Taco Exchange to India with Diljit Dosanjh",
+          "description": "Diljit Dosanjh joined Taco Bell's Global Taco Exchange as the Cheesy Double Decker Taco launched in India.",
+          "why_important": "The biggest live draw in Indian music fronting a QSR launch, the same week his Mumbai concert filled a racecourse. One talent deal spanning menu and music.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24685/diljit-dosanjh-joins-taco-bells-global-taco-exchange-in-india",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "Taco Bell",
+              "url": "https://www.tacobell.co.in"
+            }
+          ],
+          "people": [
+            {
+              "name": "Diljit Dosanjh",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "headline": "KFC India makes limited-edition Korean Drip Pants",
+          "description": "KFC India launched limited-edition Korean Drip Pants, blending streetwear and food.",
+          "why_important": "Merchandise as a menu campaign is a scarcity mechanic that generates its own coverage. Apparel drops are cheaper than media.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24675/kfc-india-blends-streetwear-and-food-with-limited-edition-korean-drip-pants",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "KFC India",
+              "url": "https://online.kfc.co.in"
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "Telegram launches a News Feed for Premium users",
+          "description": "Pavel Durov unveiled a Telegram News Feed for Premium subscribers.",
+          "why_important": "A messaging app adding a feed creates a new distribution surface with no advertising competition yet. Early, cheap, and worth testing.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24714/pavel-durov-unveils-telegram-news-feed-for-premium-users-at-blockchain-life-2026",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "Telegram",
+              "url": "https://telegram.org"
+            }
+          ],
+          "people": [
+            {
+              "name": "Pavel Durov",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "headline": "Scratchpad launches Frst as a dedicated branding vertical",
+          "description": "Scratchpad launched Frst, a branding vertical backed by more than 50 brand stories.",
+          "why_important": "Independent shops are formalising brand strategy as a separate practice to win retainers. More competition at the strategic end.",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/scratchpad-launches-frst-as-dedicated-branding-vertical-backed-by-50-brand-stories/",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "Scratchpad",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "Adobe Acrobat enters Indian micro-drama with 'The Nobodies'",
+          "description": "Adobe Acrobat launched a satirical micro-drama series, 'The Nobodies', in India.",
+          "why_important": "A global software brand making branded micro-drama for India is the format's furthest reach yet. B2B software using entertainment is genuinely new.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24644/adobe-acrobat-enters-indias-micro-drama-space-with-satirical-series-the-nobodies",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "Adobe",
+              "url": "https://www.adobe.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "ZEE5 and Rusk Media add four reality shows to Free 5",
+          "description": "ZEE5 and Rusk Media partnered to expand the Free 5 reality lineup with four new shows.",
+          "why_important": "Free ad-supported originals grow reach for advertisers while subscription stalls. Four shows at once is an inventory plan.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24655/zee5-and-rusk-media-partner-to-expand-free-5s-reality-lineup-with-four-new-shows",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "ZEE5",
+              "url": "https://www.zee5.com"
+            },
+            {
+              "name": "Rusk Media",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "YouTube Recap 2026 goes live with interactive trivia",
+          "description": "YouTube launched Recap 2026 globally with interactive trivia cards.",
+          "why_important": "Personalised year-in-review formats are the most shared content of December. Brands that build their own version get the same behaviour.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24631/youtube-recap-2026-goes-live-globally-with-interactive-trivia-cards",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "YouTube",
+              "url": "https://www.youtube.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "Eternal opens its internal AI platform Ether to other businesses",
+          "description": "Eternal made its internal AI platform, Ether, available to external businesses.",
+          "why_important": "An Indian consumer company productising its own AI stack. It competes with the global vendors on local commerce understanding.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24650/eternal-opens-internal-ai-platform-ether-to-external-businesses",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "Eternal",
+              "url": "https://www.eternal.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "Emmay Entertainment and Dashverse will build AI-first content IPs",
+          "description": "Emmay Entertainment partnered Dashverse to develop global AI-first and hybrid content IPs.",
+          "why_important": "An established production house committing to AI-first IP, the same week Instagram said unlabelled AI content loses distribution. Provenance has to be built in from the start.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24670/emmay-entertainment-partners-with-dashverse-to-develop-global-ai-first-and-hybrid-content-ips",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "Emmay Entertainment",
+              "url": null
+            },
+            {
+              "name": "Dashverse",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "DAVAT extends its jeera soda line with a sugar-free variant",
+          "description": "DAVAT launched Jeera King Sugar Free, extending its jeera soda range.",
+          "why_important": "Regional beverage brands are going after the sugar-free occasion that national colas own. Health claims in beverages need care after this week's labelling rulings.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24611/davat-takes-its-jeera-soda-legacy-forward-with-jeera-king-sugar-free",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "DAVAT",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "BULLET Microdrama and ZEE5 return Mom Talks with Parineeti Chopra",
+          "description": "BULLET Microdrama and ZEE5 unveiled season 2 of the Mom Talks IP, hosted by Parineeti Chopra.",
+          "why_important": "A microdrama IP reaching a second season with a celebrity host. The format is building franchises, not one-offs.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24589/bullet-microdrama-and-zee5-unveil-mom-talks-ip-season-2-hosted-by-parineeti-chopra",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "BULLET Microdrama",
+              "url": null
+            },
+            {
+              "name": "ZEE5",
+              "url": "https://www.zee5.com"
+            }
+          ],
+          "people": [
+            {
+              "name": "Parineeti Chopra",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "headline": "Pulpkey launches Crember for AI creator discovery",
+          "description": "Pulpkey launched Crember to simplify AI-powered creator discovery and campaign tracking.",
+          "why_important": "Creator discovery tools are multiplying while the scarce thing remains managed delivery at volume. Software does not solve the operations problem.",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/pulpkey-launches-crember-to-simplify-ai-powered-creator-discovery-and-campaign-tracking/",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "Pulpkey",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "Disney completes the Hulu integration into Disney+",
+          "description": "Disney finished integrating Hulu into Disney+, adding live TV, DVR and add-ons.",
+          "why_important": "Bundling consolidates subscriber attention into fewer apps. Fewer destinations means more competition for the same placements.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24625/disney-completes-hulu-integration-into-disney-with-live-tv-dvr-and-add-ons",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "The Walt Disney Company",
+              "url": "https://thewaltdisneycompany.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "OneNative Studio enters independent music with Beatchain",
+          "description": "OneNative Studio partnered UK-based Beatchain to expand Muzartdisco in India.",
+          "why_important": "Independent music infrastructure is where the next generation of Indian artists gets built. Brands reach them earlier and cheaper than through labels.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24603/onenative-studio-enters-independent-music-space-partners-with-uk-based-beatchain-to-expand-muzartdisco-in-india",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "OneNative Studio",
+              "url": null
+            },
+            {
+              "name": "Beatchain",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "Burger King and Mondelez launch a King Fusion Oreo range",
+          "description": "Burger King India partnered Mondelez to launch a King Fusion Oreo range.",
+          "why_important": "Co-branded menu items borrow equity in both directions and come with two marketing calendars. QSR's fastest mechanic.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24573/burger-king-india-partners-with-mondelz-to-launch-king-fusion-oreo-range",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "Burger King India",
+              "url": "https://www.burgerking.in"
+            },
+            {
+              "name": "Mondelez India",
+              "url": "https://www.mondelezinternational.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "Acerpure enters washing machines and expands air conditioners",
+          "description": "Acerpure entered India's washing machine market and expanded its air conditioner portfolio with PINOKI Technology.",
+          "why_important": "A tech-adjacent brand entering white goods needs to build trust in a category dominated by legacy names. Market entry is a full brand build.",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/acerpure-enters-indias-washing-machine-market-expands-air-conditioner-portfolio-with-pinoki-technology/",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "Acerpure",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "Huma Qureshi co-founds cosmetics brand Riceē",
+          "description": "Huma Qureshi entered the beauty industry as co-founder of Indian cosmetics brand Riceē.",
+          "why_important": "Another celebrity founder rather than endorser in beauty. Equity brings content obligation that a fee never does.",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/huma-qureshi-enters-beauty-industry-as-co-founder-of-indian-cosmetics-brand-ricee/",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "Ricee",
+              "url": null
+            }
+          ],
+          "people": [
+            {
+              "name": "Huma Qureshi",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "headline": "Netflix launches a global 'Home of Anime' hub",
+          "description": "Netflix launched a global Home of Anime hub as anime viewership tripled since 2019.",
+          "why_important": "Anime is a mass audience in India that brands reach almost entirely through merchandise. A dedicated hub makes the audience plannable.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24517/netflix-launches-global-home-of-anime-hub-as-anime-viewership-triples-since-2019",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "Netflix",
+              "url": "https://www.netflix.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "Prime Video adds Lionsgate Play's Tiger TV as an add-on",
+          "description": "Prime Video added Tiger TV, Lionsgate Play's Punjabi and Hindi service, as an add-on subscription.",
+          "why_important": "Punjabi-language streaming reaching an aggregator platform is a real regional distribution step. Punjabi music and film travel further than their budgets suggest.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24524/prime-video-adds-lionsgate-plays-punjabi-and-hindi-service-tiger-tv-as-an-add-on-subscription",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "Prime Video",
+              "url": "https://www.primevideo.com"
+            },
+            {
+              "name": "Lionsgate",
+              "url": "https://www.lionsgate.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "headline": "AWS puts AI-native office apps inside Quick",
+          "description": "Amazon Web Services unveiled AI-native office applications inside its AWS Quick workspace.",
+          "why_important": "Another free or bundled productivity suite competing with the tools marketing teams pay for. Tooling costs keep getting squeezed.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24501/amazon-web-services-unveils-ai-native-office-apps-inside-aws-quick-workspace",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "Amazon Web Services",
+              "url": "https://aws.amazon.com"
+            }
+          ],
+          "people": []
+        }
+      ],
+      "bucket4": [
+        {
+          "person": "Vinay Sarawagi",
+          "org": "NDTV",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Chief Digital Officer",
+          "new_company": "NDTV",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/ndtv-elevates-vinay-sarawagi-to-chief-digital-officer-to-drive-digital-expansion/",
+          "date": "2026-12-05",
+          "linkedin_url": null,
+          "company_url": "https://www.ndtv.com"
+        },
+        {
+          "person": "Virat Khullar",
+          "org": "Hyundai Motor India",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Vice President – Marketing, PR & CSR",
+          "new_company": "Hyundai Motor India",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/virat-khullar-promoted-to-vice-president-marketing-pr-csr-at-hyundai-motor-india/",
+          "date": "2026-12-05",
+          "linkedin_url": null,
+          "company_url": "https://www.hyundai.com/in"
+        },
+        {
+          "person": "Arjun Pandyanathan",
+          "org": "Brigade Group",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Head of Marketing – Tamil Nadu",
+          "new_company": "Brigade Group",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/arjun-pandyanathan-joins-brigade-group-as-head-of-marketing-tamil-nadu/",
+          "date": "2026-12-04",
+          "linkedin_url": null,
+          "company_url": "https://www.brigadegroup.com"
+        },
+        {
+          "person": "Drashti Thaker",
+          "org": "Adani Group",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Corporate Brand Custodian",
+          "new_company": "Adani Group",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/drashti-thaker-joins-adani-group-as-corporate-brand-custodian/",
+          "date": "2026-12-04",
+          "linkedin_url": null,
+          "company_url": "https://www.adani.com"
+        },
+        {
+          "person": "Geetanjali Thakur",
+          "org": "PepsiCo",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Associate Director, Integrated Marketing",
+          "new_company": "PepsiCo India",
+          "source_name": "EVENTFAQS",
+          "source_url": "https://in.eventfaqs.com/2026/12/04/geetanjali-thakur-joins-pepsico-as-associate-director-integrated-marketing/",
+          "date": "2026-12-04",
+          "linkedin_url": null,
+          "company_url": "https://www.pepsicoindia.co.in"
+        },
+        {
+          "person": "Sudeshna Singh",
+          "org": "ToneTag",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Co-Founder and Chief Marketing Officer",
+          "new_company": "ToneTag",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/tonetag-elevates-four-leaders-to-key-roles-to-drive-business-expansion-and-growth/",
+          "date": "2026-12-03",
+          "linkedin_url": null,
+          "company_url": "https://www.tonetag.com"
+        },
+        {
+          "person": "Himaghna Dey Sarkar",
+          "org": "ToneTag",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Co-Founder and Chief Expansion Officer",
+          "new_company": "ToneTag",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/tonetag-elevates-four-leaders-to-key-roles-to-drive-business-expansion-and-growth/",
+          "date": "2026-12-03",
+          "linkedin_url": null,
+          "company_url": "https://www.tonetag.com"
+        },
+        {
+          "person": "Gourab Mitra",
+          "org": "ToneTag",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Chief Operations Officer",
+          "new_company": "ToneTag",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/tonetag-elevates-four-leaders-to-key-roles-to-drive-business-expansion-and-growth/",
+          "date": "2026-12-03",
+          "linkedin_url": null,
+          "company_url": "https://www.tonetag.com"
+        },
+        {
+          "person": "Abhishek Kumar Singh",
+          "org": "ToneTag",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Chief Product Officer",
+          "new_company": "ToneTag",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/tonetag-elevates-four-leaders-to-key-roles-to-drive-business-expansion-and-growth/",
+          "date": "2026-12-03",
+          "linkedin_url": null,
+          "company_url": "https://www.tonetag.com"
+        },
+        {
+          "person": "Rohit Bhagat",
+          "org": "Flipkart Group",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Executive Chair and Chief Executive Officer (effective late February 2027)",
+          "new_company": "Flipkart Group",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/flipkart-group-names-rohit-bhagat-as-executive-chair-and-ceo/",
+          "date": "2026-12-03",
+          "linkedin_url": null,
+          "company_url": "https://www.flipkart.com"
+        },
+        {
+          "person": "Shubhodip Pal",
+          "org": "ORN.com",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Global Chief Marketing and Partnerships Officer",
+          "new_company": "ORN.com",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/orn-com-names-shubhodip-pal-as-global-chief-marketing-and-partnerships-officer/",
+          "date": "2026-12-03",
+          "linkedin_url": null,
+          "company_url": null
+        },
+        {
+          "person": "Kiran Karthik",
+          "org": "Zepto",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Senior Vice President",
+          "new_company": "Zepto",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/kiran-karthik-elevated-to-senior-vice-president-at-zepto/",
+          "date": "2026-12-02",
+          "linkedin_url": null,
+          "company_url": "https://www.zeptonow.com"
+        },
+        {
+          "person": "Kapil Ojha",
+          "org": "BBH India",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Senior Executive Creative Director",
+          "new_company": "BBH",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/kapil-ojha-joins-bbh-india-as-senior-executive-creative-director/",
+          "date": "2026-12-02",
+          "linkedin_url": null,
+          "company_url": "https://www.bartleboglehegarty.com"
+        },
+        {
+          "person": "Manojkumar Chandrashekharan",
+          "org": "Thangamayil Jewellery",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Business Head",
+          "new_company": "Thangamayil Jewellery",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/manojkumar-chandrashekharan-promoted-to-business-head-at-thangamayil-jewellery/",
+          "date": "2026-12-02",
+          "linkedin_url": null,
+          "company_url": null
+        },
+        {
+          "person": "Pankaj Gupta",
+          "org": "CNH Industrial Capital",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Managing Director – India",
+          "new_company": "CNH Industrial Capital",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/cnh-names-pankaj-gupta-as-managing-director-of-cnh-industrial-capital-in-india/",
+          "date": "2026-12-02",
+          "linkedin_url": null,
+          "company_url": null
+        },
+        {
+          "person": "Sonam Pradhan",
+          "org": "Reliance Consumer Products",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Head of Media Strategy and Brand Communication",
+          "new_company": "Reliance Consumer Products",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/reliance-consumer-products-appoints-sonam-pradhan-as-head-of-media-strategy-and-brand-communication/",
+          "date": "2026-12-02",
+          "linkedin_url": null,
+          "company_url": null
+        },
+        {
+          "person": "Sachin Budhraja",
+          "org": "Dabur India",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Chief Executive Officer, International Business Division",
+          "new_company": "Dabur",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/dabur-names-sachin-budhraja-ceo-of-international-business-division/",
+          "date": "2026-12-02",
+          "linkedin_url": null,
+          "company_url": "https://www.dabur.com"
+        },
+        {
+          "person": "Mohnish Sharma",
+          "org": "PHD",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Vice President – Influencer Marketing",
+          "new_company": "PHD",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/mohnish-sharma-elevated-to-vice-president-influencer-marketing-at-phd/",
+          "date": "2026-12-02",
+          "linkedin_url": null,
+          "company_url": "https://www.phdmedia.com"
+        },
+        {
+          "person": "Suvarna Nag",
+          "org": "flutrr",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Business Head",
+          "new_company": "flutrr",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/flutrr-appoints-suvarna-nag-as-business-head-to-lead-new-venture/",
+          "date": "2026-12-02",
+          "linkedin_url": null,
+          "company_url": null
+        },
+        {
+          "person": "Anaswar Rajagopal",
+          "org": "Colgate-Palmolive",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Senior Director, Marketing, APAC",
+          "new_company": "Colgate-Palmolive India",
+          "source_name": "EVENTFAQS",
+          "source_url": "https://in.eventfaqs.com/2026/12/02/colgate-palmolive-elevates-anaswar-rajagopal-to-senior-director-marketing-apac/",
+          "date": "2026-12-02",
+          "linkedin_url": null,
+          "company_url": "https://www.colgatepalmolive.co.in"
+        },
+        {
+          "person": "Sunaina Manerker",
+          "org": "Hilton Mumbai International Airport",
+          "previous_role": "Not disclosed",
+          "new_role_title": "General Manager",
+          "new_company": "Hilton",
+          "source_name": "EVENTFAQS",
+          "source_url": "https://in.eventfaqs.com/2026/12/02/sunaina-manerker-appointed-general-manager-at-hilton-mumbai-international-airport/",
+          "date": "2026-12-02",
+          "linkedin_url": null,
+          "company_url": "https://www.hilton.com"
+        },
+        {
+          "person": "Yee King Chew",
+          "org": "Korber",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Senior Vice President APAC, Supply Chain",
+          "new_company": "Korber",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/korber-names-yee-king-chew-as-senior-vice-president-apac/",
+          "date": "2026-12-01",
+          "linkedin_url": null,
+          "company_url": null
+        },
+        {
+          "person": "Dr Shivkumar Pandey",
+          "org": "AIShield",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Chief Executive Officer",
+          "new_company": "AIShield",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/aishield-names-dr-shivkumar-pandey-as-ceo/",
+          "date": "2026-12-01",
+          "linkedin_url": null,
+          "company_url": null
+        },
+        {
+          "person": "Shailesh Waingankar",
+          "org": "Standard Chartered",
+          "previous_role": "Global Marketing Effectiveness",
+          "new_role_title": "Departs Standard Chartered",
+          "new_company": "Standard Chartered",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/shailesh-waingankar-departs-standard-chartered-after-global-marketing-effectiveness-stint/",
+          "date": "2026-12-01",
+          "linkedin_url": null,
+          "company_url": "https://www.sc.com/in"
+        },
+        {
+          "person": "Rahul Tyagi",
+          "org": "DLF",
+          "previous_role": "Not disclosed",
+          "new_role_title": "Assistant Vice President – Signages",
+          "new_company": "DLF",
+          "source_name": "MediaNews4U",
+          "source_url": "https://www.medianews4u.com/dlf-appoints-rahul-tyagi-as-assistant-vice-president-signages/",
+          "date": "2026-11-30",
+          "linkedin_url": null,
+          "company_url": "https://www.dlf.in"
+        }
+      ],
+      "bucket5": [
+        {
+          "headline": "Kantar put microdrama at 76 million Indians — the format now has a number",
+          "product_fit": "Crunchy + Memed",
+          "insight": "Third-party measurement is what media planners were waiting for, and it landed the same week Adobe Acrobat shipped a branded micro-drama, Saffola made one for Instagram, BULLET and ZEE5 renewed Mom Talks for a second season, and ZEE5 and Rusk Media added four shows. Six weeks ago this was an experiment; it is now a measured touchpoint with a 76-million reach figure and ₹300 crore of committed production money chasing capacity that does not exist. Crunchy to produce at serial cadence, Memed to cut each episode into the feed that drives discovery. Lead every conversation with the Kantar number — it is the permission slip clients needed.",
+          "ref_bucket_label": "Bucket 1 — Mandates & Campaigns",
+          "ref_item": "Microdrama now reaches 76 million Indians, says Kantar",
+          "source_url": "https://www.adgully.com/post/24530/microdrama-reaches-76-million-indians-as-new-media-touchpoint-kantar-report"
+        },
+        {
+          "headline": "Instagram will drop unlabelled AI content from feeds — provenance is now a distribution requirement",
+          "product_fit": "Crunchy + Imagined",
+          "insight": "Keeping unlabelled realistic AI posts out of feeds means synthetic content without a declaration simply does not reach anyone, and Emmay committed to AI-first IP in the same week while MIB's OTT advisory is still fresh. Almost no Indian production partner can supply a documented provenance chain, and almost no brand has a labelling step in its approval workflow. Crunchy for AI-assisted work produced with that chain intact, Imagined for the labelling and disclosure layer where it publishes. Sell the compliance, not the novelty — that is the part clients cannot build themselves.",
+          "ref_bucket_label": "Bucket 1 — Mandates & Campaigns",
+          "ref_item": "Instagram will bar unlabelled realistic AI posts from feeds",
+          "source_url": "https://www.adgully.com/post/24642/instagram-to-bar-unlabelled-realistic-ai-posts-and-repeat-profiles-from-feeds"
+        },
+        {
+          "headline": "Dentsu's 2027 forecast names creator-led commerce as a growth driver",
+          "product_fit": "Solo + Memed",
+          "insight": "India's ad spend going to $14.5 billion with digital, retail media and creator-led commerce cited as the engines, in the same week Snapdeal set out to onboard one lakh creators and the ICC created a dedicated Content Creator Specialist role. Creator work is moving from campaign spend to operations: a hundred thousand creators is a management and throughput problem, not a creative brief. Solo is built for scouted, vetted, outcome-priced creator programmes, with Memed multiplying everything they produce. Take the forecast to any brand whose creator spend is still a per-post line item.",
+          "ref_bucket_label": "Bucket 1 — Mandates & Campaigns",
+          "ref_item": "Dentsu forecasts India ad spend at $14.5 billion in 2027",
+          "source_url": "https://www.medianews4u.com/india-ad-spend-to-grow-6-to-14-5-billion-in-2027-as-digital-retail-media-and-creator-led-commerce-drive-growth-dentsu/"
+        },
+        {
+          "headline": "WARC says performance budgets are absorbing media inflation — owned reach is the hedge",
+          "product_fit": "ScoopWhoop + Memed",
+          "insight": "Fragmented media inflation hits the budgets measured most tightly, which is where finance looks first when it wants savings. Brands in that squeeze need reach that is not repriced every quarter by an auction. ScoopWhoop is owned distribution at scale and Memed makes existing assets go further rather than commissioning more. Frame it as cost per outcome against a rising auction floor, not as a creative upgrade — that is the argument a CFO signs.",
+          "ref_bucket_label": "Bucket 1 — Mandates & Campaigns",
+          "ref_item": "WARC says performance advertisers are absorbing media inflation",
+          "source_url": "https://www.adgully.com/post/24699/performance-advertisers-bear-brunt-of-fragmented-media-inflation-warc"
+        },
+        {
+          "headline": "Nielsen now owns DoubleVerify — one company grades digital advertising",
+          "product_fit": "Imagined + ScoopWhoop",
+          "insight": "A $2.15 billion all-cash deal consolidates measurement and verification into a single counterparty, weeks after Publicis closed LiveRamp and Taboola took Dianomi. The infrastructure layer of advertising is concentrating fast, and brands that depend entirely on it have no leverage over how they are measured. Imagined for owned data and measurement surfaces a brand controls, ScoopWhoop for reach that does not need third-party verification to be real. Raise it with anyone whose entire reporting stack now runs through one vendor.",
+          "ref_bucket_label": "Bucket 2 — M&A",
+          "ref_item": "Nielsen closes its $2.15 billion DoubleVerify acquisition",
+          "source_url": "https://www.adgully.com/post/24528/nielsen-closes-215-billion-all-cash-acquisition-of-doubleverify"
+        },
+        {
+          "headline": "BMW went global with McCann — one brief now sets auto creative in every market",
+          "product_fit": "Memed + Crunchy",
+          "insight": "A global creative mandate of this size means local auto work gets adapted rather than originated, which is exactly where volume and localisation become the opportunity. Global assets never fit Indian occasions — the festive and wedding calendars, regional language, the formats Indian audiences actually watch. Memed to adapt and multiply the global asset into what each market needs, Crunchy for the local work the global film cannot do. Approach the market team, not the global one.",
+          "ref_bucket_label": "Bucket 1 — Mandates & Campaigns",
+          "ref_item": "BMW appoints McCann its global creative agency",
+          "source_url": "https://www.medianews4u.com/bmw-appoints-mccann-as-global-creative-agency/"
+        },
+        {
+          "headline": "Three talent-pipeline stories in one week — the shortage is now documented",
+          "product_fit": "The Lit School + Crunchy",
+          "insight": "A D&AD report finding entry-level roles outpacing education, Raj Kamble launching OpenX Innovation University, and Schbang putting a live brief in front of 480 students. Two agencies bought creative studios last month because they could not hire fast enough; this is the same shortage seen from the supply side. The Lit School is the structured answer to a practitioner pipeline and Crunchy is the capacity it feeds. Useful framing for any client asking why production should be partnered rather than built in-house.",
+          "ref_bucket_label": "Bucket 1 — Mandates & Campaigns",
+          "ref_item": "A D&AD report finds entry-level creative jobs outpacing education",
+          "source_url": "https://www.medianews4u.com/dad-report-finds-entry-level-creative-jobs-evolving-faster-than-education-can-keep-up/"
+        },
+        {
+          "headline": "Television has no full currency and a parliamentary panel is now watching",
+          "product_fit": "ScoopWhoop + Memed",
+          "insight": "BARC resuming only partial playout data while ratings await MIB clearance, a Parliamentary IT panel flagging TV ratings, and pay DTH shedding 2.5 million subscribers as IPTV reaches 7.15 million. Television is being traded without a complete currency and losing distribution at the same time. That is both a negotiating opportunity on TV rates and a reason to put weight behind channels that measure themselves. ScoopWhoop for owned reach with its own numbers, Memed to make a television asset work everywhere else. Bring it to any client holding a large committed TV budget for 2027.",
+          "ref_bucket_label": "Bucket 1 — Mandates & Campaigns",
+          "ref_item": "BARC resumes partial playout data as TV ratings await clearance",
+          "source_url": "https://www.adgully.com/post/24676/barc-resumes-partial-playout-data-release-in-two-phases-as-tv-ratings-await-mib-nod"
+        },
+        {
+          "headline": "Interbrand's table crossed ₹12.6 trillion — brand building has a return number",
+          "product_fit": "Crunchy + Imagined",
+          "insight": "Eight Indian brands past ₹500 billion and the whole table above ₹12.6 trillion, published the same week Omnicom launched Effectiveness Dialogues with Les Binet and Project Worldwide put out a CMO effectiveness study. The industry is assembling the evidence base for long-term brand investment just as performance budgets get squeezed by inflation. Crunchy for work built to compound rather than convert, Imagined for the owned surfaces that hold brand equity. Use the number wherever a client is defending brand spend against a performance-only argument.",
+          "ref_bucket_label": "Bucket 1 — Mandates & Campaigns",
+          "ref_item": "Interbrand's Best Indian Brands crosses ₹12.6 trillion",
+          "source_url": "https://www.adgully.com/post/24736/interbrands-best-indian-brands-2026-crosses-inr126-trillion-as-eight-top-brands-pass-inr500b"
+        },
+        {
+          "headline": "Two consumer cases now name brand ambassadors, not just brands",
+          "product_fit": "Crunchy + Imagined",
+          "insight": "A Kota consumer panel issuing notices to ambassadors over the Priyagold row and the Rajasthan High Court staying a case against Salman Khan over a Rajshree ad. Personal liability changes what talent will agree to say, which changes scripts, and it lands on top of ASCI finding 98% of violations on digital and a Supreme Court direction on food labelling. Every endorsement script now needs a substantiation trail behind it. Crunchy for claims-safe creative built from documented proof, Imagined for the substantiation layer on owned channels. Offer the review before the shoot, not after the notice.",
+          "ref_bucket_label": "Bucket 1 — Mandates & Campaigns",
+          "ref_item": "Kota consumer panel issues notices to brand ambassadors over the Priyagold row",
+          "source_url": "https://www.adgully.com/post/24613/kota-consumer-panel-issues-notices-to-brand-ambassadors-over-priyagold-row"
+        },
+        {
+          "headline": "Platform policy moved four times this week — reach you do not own keeps shrinking",
+          "product_fit": "ScoopWhoop + Imagined",
+          "insight": "The EU flagging Meta over scam ads, MeitY ordering disclosure of government takedowns, X adding teen supervision, and the Allahabad High Court questioning Google, Meta and music streamers. Add FWICE attacking safe harbour directly and Amazon closing its India Kindle store, and the pattern is unmistakable: platform-dependent reach is subject to change without notice. ScoopWhoop is distribution a brand can plan on and Imagined is the owned surface behind it. This clears risk committees that reject creative pitches, which is precisely why it is worth leading with.",
+          "ref_bucket_label": "Bucket 1 — Mandates & Campaigns",
+          "ref_item": "The EU flags Meta over scam advertising",
+          "source_url": "https://www.adgully.com/post/24713/eu-flags-meta-over-scam-ads-under-digital-services-act"
+        },
+        {
+          "headline": "Snapdeal wants one lakh creators in six months — that is an operations brief",
+          "product_fit": "Solo + Memed",
+          "insight": "A hundred thousand creators cannot be recruited, briefed, paid and quality-controlled by a marketing team, and tooling alone does not solve it — Pulpkey launched a discovery platform the same week, which is the easy part. What is scarce is managed delivery: scouting, vetting, briefing and consistent output at volume. Solo does exactly that and Memed multiplies what comes out. Any brand announcing a creator programme in the tens of thousands has this gap and has not costed it.",
+          "ref_bucket_label": "Bucket 1 — Mandates & Campaigns",
+          "ref_item": "Snapdeal expands SlayClan toward one lakh creators",
+          "source_url": "https://www.adgully.com/post/24505/snapdeal-expands-slayclan-plans-to-onboard-1-lakh-creators-in-six-months"
+        },
+        {
+          "headline": "Taco Bell signed Diljit the same week he filled a racecourse — one deal, two economies",
+          "product_fit": "Crunchy + Memed",
+          "insight": "Diljit Dosanjh fronting Taco Bell's Global Taco Exchange while playing the RuPay AURA tour at Mahalaxmi Racecourse shows how a single talent relationship spans menu, music and live. Most brands buy one of those and film none of the others. The opportunity is the overlap: Crunchy for sponsor-owned on-ground moments at the live property, Memed to clip the concert, the launch and everything between into weeks of feed. Pitch the brand that holds the talent deal, and ask what it is doing with the live footage it already paid for.",
+          "ref_bucket_label": "Experiential Economy",
+          "ref_item": "Diljit Dosanjh brings the RuPay AURA tour to Mumbai's Mahalaxmi Racecourse",
+          "source_url": "https://in.eventfaqs.com/2026/11/30/diljit-dosanjh-brings-rupay-aura-india-tour-2026-to-mumbai-with-a-high-energy-concert-at-mahalaxmi-racecourse/"
+        },
+        {
+          "headline": "Blenders Pride's fashion tour is the template for advertising without advertising",
+          "product_fit": "Crunchy + ScoopWhoop",
+          "insight": "'Forever Blending, Forever Becoming' continues the longest-running brand-owned fashion property in India, and it exists because spirits cannot advertise. That constraint produced the most durable owned IP in the market — the event is the media buy. Johnnie Walker built its own festival a fortnight ago on the same logic. Crunchy to produce the content an owned property needs to reach anyone who was not there, ScoopWhoop for the cultural reach a brand channel cannot generate. Pitch any category facing an advertising restriction: the constraint is the brief.",
+          "ref_bucket_label": "Experiential Economy",
+          "ref_item": "Blenders Pride Fashion Tour runs on 'Forever Blending, Forever Becoming'",
+          "source_url": "https://in.eventfaqs.com/2026/12/04/blenders-pride-fashion-tour-2026-to-celebrate-evolving-identities-through-forever-blending-forever-becoming/"
+        },
+        {
+          "headline": "Ramayana passed ₹1,000 crore and the slate held for a second week",
+          "product_fit": "Memed + ScoopWhoop",
+          "insight": "₹1,012.29 crore for one title, and for the second consecutive week other releases performed — Maatrubhumi at ₹20.53 crore and Eetha at ₹28.51 crore on 4 December. The winner-takes-all pattern that held through November has genuinely broken, so co-promotion on a non-marquee slate is worth pricing again rather than refusing. The safer structure is unchanged: content volume around a release delivers whichever way the film lands. Memed for clip volume, ScoopWhoop for reach. Note what the merchandise mandate on Ramayana is now worth against what it cost.",
+          "ref_bucket_label": "Experiential Economy",
+          "ref_item": "Ramayana crosses ₹1,000 crore",
+          "source_url": "https://www.bollywoodhungama.com/movie/ramayana-part-i/box-office/"
+        },
+        {
+          "headline": "The UK is banning ticket touting — India's live market will be measured against it",
+          "product_fit": "Imagined + Crunchy",
+          "insight": "Making resale for profit illegal is the most significant live-events consumer policy in years, and resale is where a large share of Indian live value currently leaks away from promoters and sponsors. The same week, an industry argument made the case that Indian live events over-invest in headliners and under-invest in the experience. Both point the same way: controlled ticketing and a better-built experience are where the value sits. Imagined for ticketing and landing surfaces a property controls, Crunchy for the experience worth paying for. Context for now, but it will be a pitch within a year.",
+          "ref_bucket_label": "Experiential Economy",
+          "ref_item": "The UK will make ticket touting for profit illegal",
+          "source_url": "https://in.eventfaqs.com/2026/12/04/uk-government-to-ban-ticket-touting-making-resale-of-live-event-tickets-for-profit-illegal/"
+        },
+        {
+          "headline": "PUMA signed a teenager for the long run — buy talent before the fame",
+          "product_fit": "Solo + Memed",
+          "insight": "A multi-year deal with Vaibhav Sooryavanshi is a bet on a decade of content at today's price, and it is the second PUMA cricket signing this fortnight. The same logic applies far below cricket: Yogasana Bharat just won federation status, the Esports Foundation is building to 100 clubs, and women's cricket rights are still priced below the men's game. Solo for scouting and managing athlete and creator talent before the market reprices it, Memed to turn a signing into continuous content rather than one shoot. Pitch brands that want sport equity but cannot afford a marquee name.",
+          "ref_bucket_label": "Experiential Economy",
+          "ref_item": "PUMA signs Vaibhav Sooryavanshi to a multi-year deal",
+          "source_url": "https://www.adgully.com/post/24674/puma-bets-big-on-the-future-of-cricket-signs-a-landmark-deal-with-vaibhav-sooryavanshi"
+        }
+      ],
+      "bucket6": [
+        {
+          "category": "Film & Entertainment Launches",
+          "region": "India",
+          "headline": "Ramayana crosses ₹1,000 crore",
+          "description": "Ramayana – Part I passed the thousand-crore mark, reaching ₹1,012.29 crore lifetime.",
+          "why_important": "The first Indian release to compound this far this fast, five weeks after opening. Everything attached to it — merchandise, co-promotion, music — has returned more than anyone priced at signing.",
+          "source_name": "Bollywood Hungama",
+          "source_url": "https://www.bollywoodhungama.com/movie/ramayana-part-i/box-office/",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "Bollywood Hungama",
+              "url": "https://www.bollywoodhungama.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Film & Entertainment Launches",
+          "region": "India",
+          "headline": "Two 4 December releases open above ₹20 crore",
+          "description": "Maatrubhumi reached ₹20.53 crore and Eetha ₹28.51 crore after opening on 4 December, with four smaller releases alongside.",
+          "why_important": "Second consecutive week where the non-marquee slate performed. The winner-takes-all pattern that held through November has genuinely broken, which changes how co-promotion should be priced.",
+          "source_name": "Bollywood Hungama",
+          "source_url": "https://www.bollywoodhungama.com/movie/eetha/box-office/",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "Bollywood Hungama",
+              "url": "https://www.bollywoodhungama.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Film & Entertainment Launches",
+          "region": "Global",
+          "headline": "YouTube takes Oscars streaming rights for $415 million",
+          "description": "YouTube secured Oscars streaming rights from 2029 in a $415 million deal.",
+          "why_important": "The biggest awards telecast in the world moving to a video platform. Live event advertising follows the audience onto YouTube.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24715/youtube-secures-415m-oscars-streaming-rights-from-2029",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "YouTube",
+              "url": "https://www.youtube.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Festivals & Culture",
+          "region": "India",
+          "headline": "India Biennale opens across Delhi",
+          "description": "India Biennale 2026 opened in Delhi with art, architecture and immersive experiences across the city.",
+          "why_important": "A city-wide art biennale creates dozens of branded moments rather than one venue. Cultural credibility at this scale is hard to buy any other way.",
+          "source_name": "EVENTFAQS",
+          "source_url": "https://in.eventfaqs.com/2026/12/04/india-biennale-2026-opens-in-delhi-bringing-art-architecture-and-immersive-experiences-across-the-city/",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "India Biennale",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Festivals & Culture",
+          "region": "India",
+          "headline": "Artie's Festival India returns to the NCPA for a 31st edition",
+          "description": "Artie's Festival India came back to the NCPA for its 31st edition with 'Mostly Beethoven'.",
+          "why_important": "Thirty-one editions is unusual longevity for an Indian classical music property. Long-running festivals are the cheapest to join and impossible to start.",
+          "source_name": "EVENTFAQS",
+          "source_url": "https://in.eventfaqs.com/2026/12/04/arties-festival-india-returns-to-ncpa-for-31st-edition-with-mostly-beethoven/",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "Artie's Festival India",
+              "url": null
+            },
+            {
+              "name": "NCPA",
+              "url": "https://www.ncpamumbai.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Festivals & Culture",
+          "region": "India",
+          "headline": "Inside the team behind Rinku Singh and Priya Saroj's Lucknow wedding",
+          "description": "A report detailed the team behind cricketer Rinku Singh and Priya Saroj's Lucknow wedding.",
+          "why_important": "Celebrity weddings are the showcase that sets expectations for the whole ₹7.5 lakh crore season. The vendors behind them are the industry's real decision-makers.",
+          "source_name": "EVENTFAQS",
+          "source_url": "https://in.eventfaqs.com/2026/12/04/inside-rinku-singh-and-priya-sarojs-lucknow-wedding-meet-the-team-behind-the-celebrations/",
+          "date": "2026-12-04",
+          "companies": [],
+          "people": [
+            {
+              "name": "Rinku Singh",
+              "linkedin_url": null
+            },
+            {
+              "name": "Priya Saroj",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "category": "Brand Experiences & IPs",
+          "region": "India",
+          "headline": "Blenders Pride Fashion Tour runs on 'Forever Blending, Forever Becoming'",
+          "description": "The Blenders Pride Fashion Tour 2026 will celebrate evolving identities with 'Forever Blending, Forever Becoming'.",
+          "why_important": "The longest-running brand-owned fashion property in India, and the template for how spirits brands advertise without advertising. Owned IP is the whole media plan here.",
+          "source_name": "EVENTFAQS",
+          "source_url": "https://in.eventfaqs.com/2026/12/04/blenders-pride-fashion-tour-2026-to-celebrate-evolving-identities-through-forever-blending-forever-becoming/",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "Blenders Pride",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Brand Experiences & IPs",
+          "region": "India",
+          "headline": "The Real Van Gogh immersive experience returns to Mumbai",
+          "description": "The Real Van Gogh Immersive Experience came back to Mumbai with 22,000-lumen projection.",
+          "why_important": "Ticketed immersive art is now a repeatable Indian business. The format is built for photography, which makes it a sponsor's content engine.",
+          "source_name": "EVENTFAQS",
+          "source_url": "https://in.eventfaqs.com/2026/12/04/the-real-van-gogh-immersive-experience-returns-to-mumbai-with-22000-lumen-projection-technology/",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "The Real Van Gogh Immersive Experience",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Brand Experiences & IPs",
+          "region": "India",
+          "headline": "JSW Motors launches with Akash Ambani and AP Dhillon",
+          "description": "JSW Motors made its automotive debut with a star-studded launch featuring Akash Ambani and AP Dhillon.",
+          "why_important": "A car launch staged as a music and culture event rather than a press conference. Auto reveals are becoming entertainment properties.",
+          "source_name": "EVENTFAQS",
+          "source_url": "https://in.eventfaqs.com/2026/12/04/jsw-motors-makes-its-automotive-debut-with-star-studded-launch-featuring-akash-ambani-and-ap-dhillon/",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "JSW",
+              "url": "https://www.jsw.in"
+            }
+          ],
+          "people": [
+            {
+              "name": "Akash Ambani",
+              "linkedin_url": null
+            },
+            {
+              "name": "AP Dhillon",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "category": "Brand Experiences & IPs",
+          "region": "India",
+          "headline": "Kolkata Comic Con sets its 2027 return for March",
+          "description": "Kolkata Comic Con 2027 set return dates of 6 and 7 March.",
+          "why_important": "Second Comic Con date announcement in two weeks. Fandom events reach a young, high-engagement audience with almost no non-endemic brands present.",
+          "source_name": "SportzPower",
+          "source_url": "https://sportzpower.com/kolkata-comic-con-2027-sets-march-6-7-return-dates/",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "Kolkata Comic Con",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Sports & Endurance",
+          "region": "India",
+          "headline": "MG ISL passes 120 million YouTube viewers in under two months",
+          "description": "MG ISL reached 120 million viewers on YouTube in less than two months.",
+          "why_important": "Free streaming is delivering football audiences at a scale Indian broadcast never did. The reach is real and the inventory is still cheap.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24695/mg-isl-reaches-120-million-viewers-on-youtube-in-under-two-months",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "Indian Super League",
+              "url": null
+            },
+            {
+              "name": "YouTube",
+              "url": "https://www.youtube.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Sports & Endurance",
+          "region": "India",
+          "headline": "ISL reports reach doubling with Kerala leading watch time",
+          "description": "The ISL said reach is up twofold in under two months, with Kerala topping watch time.",
+          "why_important": "Regional concentration in football viewing tells sponsors exactly where to spend. Kerala is a distinct media market for this sport.",
+          "source_name": "SportzPower",
+          "source_url": "https://sportzpower.com/reach-up-2x-in-under-2-months-kerala-tops-in-watch-time-isl/",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "Indian Super League",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Sports & Endurance",
+          "region": "India",
+          "headline": "Navi Mumbai hosts Maharashtra's first night street race",
+          "description": "Navi Mumbai staged Maharashtra's first night street race as the Indian Racing Festival finale.",
+          "why_important": "Night street racing in a metro is a spectacle built for footage. First editions price sponsorship to fill the grid.",
+          "source_name": "SportzPower",
+          "source_url": "https://sportzpower.com/navi-mumbai-lights-up-for-maharashtras-1st-night-street-race-irf-finale/",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "Indian Racing Festival",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Sports & Endurance",
+          "region": "Global",
+          "headline": "The Esports Foundation will expand to 100 clubs in 2027",
+          "description": "The Esports Foundation announced plans to grow its global club programme to 100 clubs in 2027.",
+          "why_important": "Grassroots esports infrastructure is where the next generation of players and audiences forms. Club-level sponsorship is cheap and unclaimed.",
+          "source_name": "SportzPower",
+          "source_url": "https://sportzpower.com/esports-foundation-expands-global-club-program-to-100-clubs-in-2027/",
+          "date": "2026-12-04",
+          "companies": [
+            {
+              "name": "Esports Foundation",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Ticketing, Venues & Policy",
+          "region": "Global",
+          "headline": "The UK will make ticket touting for profit illegal",
+          "description": "The UK government will ban ticket touting, making resale of live event tickets for profit illegal.",
+          "why_important": "The most significant live-events consumer policy in years, and a precedent India's ticketing market will be measured against. Resale is where a large share of live value currently leaks.",
+          "source_name": "EVENTFAQS",
+          "source_url": "https://in.eventfaqs.com/2026/12/04/uk-government-to-ban-ticket-touting-making-resale-of-live-event-tickets-for-profit-illegal/",
+          "date": "2026-12-04",
+          "companies": [],
+          "people": []
+        },
+        {
+          "category": "Ticketing, Venues & Policy",
+          "region": "India",
+          "headline": "An industry argument says Indian live events must invest in experience, not just the artist",
+          "description": "A commentary argued India's live entertainment industry needs to invest in the experience rather than only the headliner.",
+          "why_important": "The headliner-first model is why so many Indian festivals struggle to repeat. Sponsors who fund the experience rather than the booking get something ownable.",
+          "source_name": "EVENTFAQS",
+          "source_url": "https://in.eventfaqs.com/2026/12/04/beyond-the-headliner-why-indias-live-entertainment-industry-needs-to-invest-in-the-experience-not-just-the-artist/",
+          "date": "2026-12-04",
+          "companies": [],
+          "people": []
+        },
+        {
+          "category": "Ticketing, Venues & Policy",
+          "region": "Global",
+          "headline": "Hong Kong strengthens its MICE offering with new venues and festivals",
+          "description": "Hong Kong expanded its MICE proposition with live events, festivals and new venues.",
+          "why_important": "Asian destinations are competing hard for Indian corporate and wedding business. Destination marketing budgets follow, and they buy content.",
+          "source_name": "EVENTFAQS",
+          "source_url": "https://in.eventfaqs.com/2026/12/04/hong-kong-strengthens-mice-offering-with-live-events-festivals-and-new-venues/",
+          "date": "2026-12-04",
+          "companies": [],
+          "people": []
+        },
+        {
+          "category": "Ticketing, Venues & Policy",
+          "region": "India",
+          "headline": "Arunachal Pradesh partners APCA on hospitality and culinary talent",
+          "description": "Arunachal Pradesh partnered APCA to develop skilled hospitality and culinary talent.",
+          "why_important": "State investment in hospitality skills precedes tourism and events growth. The Northeast keeps appearing as the next live-events frontier.",
+          "source_name": "EVENTFAQS",
+          "source_url": "https://in.eventfaqs.com/2026/12/04/arunachal-pradesh-partners-with-apca-to-develop-skilled-hospitality-and-culinary-talent/",
+          "date": "2026-12-04",
+          "companies": [],
+          "people": []
+        },
+        {
+          "category": "Concerts & Live Shows",
+          "region": "India",
+          "headline": "Boiler Room and NPR Experiences take a Tomorrowland theme to Ahmedabad",
+          "description": "Boiler Room and NPR Experiences announced a Tomorrowland-themed sundowner party in Ahmedabad.",
+          "why_important": "Global festival branding licensed into tier-one Indian cities outside the metros. Ahmedabad is an under-served live market with real spending power.",
+          "source_name": "EVENTFAQS",
+          "source_url": "https://in.eventfaqs.com/2026/12/03/boilher-room-and-npr-experiences-announce-tomorrowland-themed-sundowner-party-in-ahmedabad/",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "Boiler Room",
+              "url": null
+            },
+            {
+              "name": "NPR Experiences",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Concerts & Live Shows",
+          "region": "India",
+          "headline": "Talwiinder headlines R&B Nite at Mood Indigo",
+          "description": "Talwiinder will headline R&B Nite at Mood Indigo 2026.",
+          "why_important": "College festivals are the cheapest route to a captive young audience at scale. Mood Indigo is the largest of them and brands still treat it as a logo placement.",
+          "source_name": "EVENTFAQS",
+          "source_url": "https://in.eventfaqs.com/2026/12/03/talwiinder-to-headline-rb-nite-at-mood-indigo-2026/",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "Mood Indigo",
+              "url": null
+            }
+          ],
+          "people": [
+            {
+              "name": "Talwiinder",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "category": "Brand Experiences & IPs",
+          "region": "India",
+          "headline": "Croma and OPPO build a 3D billboard for the Find X10",
+          "description": "Croma and OPPO rolled out a large-format 3D billboard for the Find X10 launch.",
+          "why_important": "Anamorphic 3D outdoor is a PR buy dressed as media — the asset is the footage, not the site. Retailer and brand splitting the cost is the efficient structure.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24659/croma-and-oppo-roll-out-larger-than-life-3d-billboard-for-find-x10-launch",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "Croma",
+              "url": "https://www.croma.com"
+            },
+            {
+              "name": "OPPO India",
+              "url": "https://www.oppo.com/in"
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Brand Experiences & IPs",
+          "region": "India",
+          "headline": "NeoWiz executes HOABL's Ayodhya clubhouse inauguration",
+          "description": "NeoWiz executed Sarayu Pravesh, the inauguration of HOABL's clubhouse in Ayodhya.",
+          "why_important": "Ayodhya is becoming a serious real estate and tourism market, and launch ceremonies there carry religious weight. Experiential work in pilgrimage cities is a growing specialism.",
+          "source_name": "EVENTFAQS",
+          "source_url": "https://in.eventfaqs.com/2026/12/03/neowiz-executes-sarayu-pravesh-marking-the-inauguration-of-hoabls-clubhouse-in-ayodhya/",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "NeoWiz",
+              "url": null
+            },
+            {
+              "name": "HOABL",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Brand Experiences & IPs",
+          "region": "India",
+          "headline": "CNN-News18 and Firstpost host a sustainability conclave",
+          "description": "CNN-News18 and Firstpost hosted the 'Sustainability Conclave: The Energy Edit' on India's energy priorities.",
+          "why_important": "Energy transition events attract industrial sponsors with very large budgets and no consumer marketing habit. An open field.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24651/cnn-news18-firstpost-host-sustainability-conclave-the-energy-edit-to-spotlight-indias-energy-priorities",
+          "date": "2026-12-03",
+          "companies": [],
+          "people": []
+        },
+        {
+          "category": "Sports & Endurance",
+          "region": "India",
+          "headline": "PUMA signs Vaibhav Sooryavanshi to a multi-year deal",
+          "description": "PUMA signed Vaibhav Sooryavanshi in what it described as a landmark multi-year cricket deal.",
+          "why_important": "A global sportswear brand betting long on a teenage cricketer. Signing talent before peak fame is how sportswear buys a decade of content cheaply.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24674/puma-bets-big-on-the-future-of-cricket-signs-a-landmark-deal-with-vaibhav-sooryavanshi",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "Puma",
+              "url": "https://in.puma.com"
+            }
+          ],
+          "people": [
+            {
+              "name": "Vaibhav Sooryavanshi",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "category": "Sports & Endurance",
+          "region": "Global",
+          "headline": "ICC publishes the Women's Champions Trophy 2027 schedule",
+          "description": "The ICC announced the schedule for the Women's Champions Trophy 2027.",
+          "why_important": "Women's cricket inventory is still priced well below the men's game while the audience closes the gap. Schedule release is when packages get written.",
+          "source_name": "SportzPower",
+          "source_url": "https://sportzpower.com/icc-announces-schedule-for-womens-champions-trophy-2027/",
+          "date": "2026-12-03",
+          "companies": [
+            {
+              "name": "ICC",
+              "url": "https://www.icc-cricket.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Brand Experiences & IPs",
+          "region": "India",
+          "headline": "Lay's builds a Ranbir Kapoor-led consumer experience",
+          "description": "Lay's celebrated consumer love with a Ranbir Kapoor-led experience.",
+          "why_important": "Snack brands converting celebrity spend into on-ground experience rather than another film. The footage from a fan event outlasts the day.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24580/lays-celebrates-consumer-love-with-ranbir-kapoor-led-experience",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "Lay's",
+              "url": "https://www.pepsicoindia.co.in"
+            },
+            {
+              "name": "PepsiCo India",
+              "url": "https://www.pepsicoindia.co.in"
+            }
+          ],
+          "people": [
+            {
+              "name": "Ranbir Kapoor",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "category": "Brand Experiences & IPs",
+          "region": "India",
+          "headline": "Godrej's DEI Lab hosts Accessible India Now!",
+          "description": "The Godrej DEI Lab hosted Accessible India Now! to advance disability inclusion.",
+          "why_important": "Corporate inclusion programmes with real events behind them, in the same week Zomato made a film about delivery partners with disabilities. Accessibility is becoming a stated brand position.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24591/godrej-dei-lab-hosts-accessible-india-now-to-advance-disability-inclusion",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "Godrej",
+              "url": "https://www.godrej.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Brand Experiences & IPs",
+          "region": "India",
+          "headline": "News18 closes its Rising Bharat Summit series with the North chapter",
+          "description": "The News18 Rising Bharat Summit concluded its regional editions with a North chapter.",
+          "why_important": "Regional editions let a broadcaster sell the same property several times over. State-level business audiences are cheaper and less contested.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24594/news18-rising-bharat-summit-wraps-up-regional-editions-with-north-chapter",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "Network18",
+              "url": "https://www.network18online.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Sports & Endurance",
+          "region": "India",
+          "headline": "Adani Realty joins the Navi Mumbai Street Race as Luxury Living Partner",
+          "description": "Adani Realty signed on as Luxury Living Partner for the Indian Racing Festival's Navi Mumbai Street Race.",
+          "why_important": "Real estate sponsoring motorsport targets exactly the buyer it wants in one weekend. Street races put the audience in the brand's own city.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24606/adani-realty-joins-navi-mumbai-street-race-as-luxury-living-partner",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "Adani Realty",
+              "url": "https://www.adanirealty.com"
+            },
+            {
+              "name": "Indian Racing Festival",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Sports & Endurance",
+          "region": "India",
+          "headline": "Wrestlers draw big bids at the Pro Wrestling League auction",
+          "description": "Wrestlers attracted strong bids at the Pro Wrestling League season 6 player auction.",
+          "why_important": "Auction values are the clearest signal of a league's commercial health. Wrestling has genuine small-town following that urban plans miss.",
+          "source_name": "SportzPower",
+          "source_url": "https://sportzpower.com/wrestlers-fetch-big-bids-at-wpl-season-6-player-auction/",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "Pro Wrestling League",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Sports & Endurance",
+          "region": "Global",
+          "headline": "The PCB and ECB sign a long-term collaboration for ILT20",
+          "description": "The PCB and ECB signed a long-term collaboration facilitating Pakistani players in the ILT20.",
+          "why_important": "Player availability deals decide which franchise leagues can assemble a marketable squad. It also matters for how Indian broadcasters treat the league.",
+          "source_name": "SportzPower",
+          "source_url": "https://sportzpower.com/pcb-ecb-ink-long-term-collab-facilitating-pak-players-in-ilt20/",
+          "date": "2026-12-02",
+          "companies": [
+            {
+              "name": "PCB",
+              "url": null
+            },
+            {
+              "name": "ECB",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Brand Experiences & IPs",
+          "region": "India",
+          "headline": "CNBC-AWAAZ runs a Market Mahakumbh on investing",
+          "description": "CNBC-AWAAZ's Market Mahakumbh spotlighted India's growth story, wealth creation and investing.",
+          "why_important": "Retail investing events draw an audience that financial brands cannot reach through advertising. Broadcaster-owned summits are reliable annual inventory.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24531/cnbc-awaaz-market-mahakumbh-spotlights-indias-growth-story-wealth-creation-and-investing",
+          "date": "2026-12-01",
+          "companies": [],
+          "people": []
+        },
+        {
+          "category": "Sports & Endurance",
+          "region": "India",
+          "headline": "Yogasana Bharat wins recognition as a national sports federation",
+          "description": "Yogasana Bharat received government recognition as a national sports federation.",
+          "why_important": "Yoga as a competitive sport with federation status creates a new sponsorship category with obvious wellness-brand fit. Nobody has taken it yet.",
+          "source_name": "SportzPower",
+          "source_url": "https://sportzpower.com/yogasana-bharat-wins-govt-recognition-as-national-sports-federation/",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "Yogasana Bharat",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Sports & Endurance",
+          "region": "Global",
+          "headline": "BIG3 will debut in Singapore in May 2027",
+          "description": "BIG3 announced a Singapore debut for May 2027 with The Wolfpack Group.",
+          "why_important": "American basketball formats entering Asia create founding-sponsor slots at introductory prices. First editions are always the cheapest.",
+          "source_name": "SportzPower",
+          "source_url": "https://sportzpower.com/big3-to-make-singapore-debut-in-may-27-with-the-wolfpack-group/",
+          "date": "2026-12-01",
+          "companies": [
+            {
+              "name": "BIG3",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Concerts & Live Shows",
+          "region": "India",
+          "headline": "Diljit Dosanjh brings the RuPay AURA tour to Mumbai's Mahalaxmi Racecourse",
+          "description": "Diljit Dosanjh played the RuPay AURA India Tour 2026 in Mumbai at the Mahalaxmi Racecourse.",
+          "why_important": "A payments brand titling the biggest live draw in Indian music, at a racecourse-scale venue. Title sponsors at this level buy footage rights they almost never use properly.",
+          "source_name": "EVENTFAQS",
+          "source_url": "https://in.eventfaqs.com/2026/11/30/diljit-dosanjh-brings-rupay-aura-india-tour-2026-to-mumbai-with-a-high-energy-concert-at-mahalaxmi-racecourse/",
+          "date": "2026-11-30",
+          "companies": [
+            {
+              "name": "RuPay",
+              "url": null
+            }
+          ],
+          "people": [
+            {
+              "name": "Diljit Dosanjh",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "category": "Concerts & Live Shows",
+          "region": "India",
+          "headline": "TribeVibe announces Aditya Gadhvi's four-city Gotilo tour for 2027",
+          "description": "TribeVibe Entertainment announced Aditya Gadhvi's four-city Gotilo India Tour 2027.",
+          "why_important": "Regional-language touring at multi-city scale is the fastest-growing part of Indian live music. Sponsorship is priced before demand is proven.",
+          "source_name": "EVENTFAQS",
+          "source_url": "https://in.eventfaqs.com/2026/11/30/tribevibe-entertainment-announces-aditya-gadhvis-four-city-gotilo-india-tour-2027/",
+          "date": "2026-11-30",
+          "companies": [
+            {
+              "name": "TribeVibe Entertainment",
+              "url": null
+            }
+          ],
+          "people": [
+            {
+              "name": "Aditya Gadhvi",
+              "linkedin_url": null
+            }
+          ]
+        },
+        {
+          "category": "Festivals & Culture",
+          "region": "India",
+          "headline": "Mumbai Fringe returns with twelve days of theatre and comedy",
+          "description": "Mumbai Fringe 2.0 will bring 12 days of theatre, comedy and live entertainment to the city.",
+          "why_important": "Twelve days of programming is a long activation window for a single sponsor. Independent theatre and comedy audiences are affluent and almost unbranded.",
+          "source_name": "EVENTFAQS",
+          "source_url": "https://in.eventfaqs.com/2026/11/30/mumbai-fringe-2-0-to-bring-12-days-of-theatre-comedy-and-live-entertainment-to-the-city/",
+          "date": "2026-11-30",
+          "companies": [
+            {
+              "name": "Mumbai Fringe",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Sports & Endurance",
+          "region": "India",
+          "headline": "Decathlon takes a three-season kit deal with Bengaluru Torpedoes",
+          "description": "Decathlon Sports India signed a three-season official kit deal with the Bengaluru Torpedoes.",
+          "why_important": "Three seasons of kit rights in volleyball is a long commitment at a low price. Non-cricket leagues are where multi-year deals are still affordable.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24495/decathlon-sports-india-signs-three-season-official-kit-deal-with-bengaluru-torpedoes",
+          "date": "2026-11-30",
+          "companies": [
+            {
+              "name": "Decathlon",
+              "url": "https://www.decathlon.in"
+            },
+            {
+              "name": "Bengaluru Torpedoes",
+              "url": null
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Sports & Endurance",
+          "region": "India",
+          "headline": "Prime Volleyball League opens season five",
+          "description": "The Prime Volleyball League tipped off season 5, calling it its biggest edition yet.",
+          "why_important": "Five seasons plus a renewed Sony and YouTube deal makes this a proven property. Sponsorship is still priced as an experiment.",
+          "source_name": "SportzPower",
+          "source_url": "https://sportzpower.com/prime-volleyball-league-tips-off-season-5-asserts-biggest-edition-yet/",
+          "date": "2026-11-30",
+          "companies": [
+            {
+              "name": "Prime Volleyball League",
+              "url": "https://www.primevolleyballleague.com"
+            }
+          ],
+          "people": []
+        },
+        {
+          "category": "Sports & Endurance",
+          "region": "Global",
+          "headline": "ICC opens bidding for Australian media rights to 2031",
+          "description": "The ICC opened bidding for 2028-2031 Australia media rights across four packages.",
+          "why_important": "Cricket rights cycles set the price of the sport's inventory worldwide. Australian results inform what Indian packages cost next.",
+          "source_name": "Adgully",
+          "source_url": "https://www.adgully.com/post/24478/icc-opens-bidding-for-2028-2031-australia-media-rights-across-four-packages",
+          "date": "2026-11-30",
+          "companies": [
+            {
+              "name": "ICC",
+              "url": "https://www.icc-cricket.com"
+            }
+          ],
+          "people": []
+        }
+      ],
+      "flagged": {
+        "bucket1": [
+          "Person (unresolved): Anil Kumble — in \"Care Health Insurance signs Anil Kumble\"",
+          "Person (unresolved): Jensen Huang — in \"Nvidia delays its SEC filing amid probes\"",
+          "Company (unresolved): OpenX Innovation University — in \"Raj Kamble launches OpenX Innovation University\"",
+          "Person (unresolved): Raj Kamble — in \"Raj Kamble launches OpenX Innovation University\"",
+          "Person (unresolved): Ranveer Singh — in \"Colgate MaxFresh signs Ranveer Singh for morning energy\"",
+          "Company (unresolved): GATSBY — in \"GATSBY works with BC Web Wise on Gen Z self-expression\"",
+          "Company (unresolved): DRA — in \"DRA renews with Rashmika Mandanna before entering Pune\"",
+          "Person (unresolved): Rashmika Mandanna — in \"DRA renews with Rashmika Mandanna before entering Pune\"",
+          "Company (unresolved): Ministry of Culture — in \"Spotify India signs an MoU with the Ministry of Culture\"",
+          "Company (unresolved): FWICE — in \"FWICE flags 70 Pakistani shows on YouTube and challenges safe harbour\"",
+          "Company (unresolved): Project Worldwide — in \"Project Worldwide publishes a 'Math of Marketing' CMO study\"",
+          "Company (unresolved): Schbang — in \"Schbang puts a real agency brief in front of 480 students\"",
+          "Company (unresolved): ATLAS SkillTech University — in \"Schbang puts a real agency brief in front of 480 students\"",
+          "Company (unresolved): IIGC — in \"India Influencer Awards is cancelled midway amid overcrowding\"",
+          "Person (unresolved): Lakshya — in \"Myntra's EORS film stages a 'Wardrobe War'\"",
+          "Person (unresolved): Fatima Sana Shaikh — in \"Myntra's EORS film stages a 'Wardrobe War'\"",
+          "Company (unresolved): Platinum Love Bands — in \"Platinum Love Bands finds love in an arranged match\"",
+          "Company (unresolved): Tiramisu — in \"Tiramisu opens a sixth Delhi store at Pacific Mall\"",
+          "Person (unresolved): Josy Paul — in \"Josy Paul will lead the Cultural Influence jury at D&AD 2027\"",
+          "Person (unresolved): Suresh Eriyat — in \"Josy Paul will lead the Cultural Influence jury at D&AD 2027\"",
+          "Company (unresolved): Paramount — in \"Paramount and Warner Bros. Discovery reshuffle South Asia leadership\"",
+          "Person (unresolved): Arjun Nohwar — in \"Paramount and Warner Bros. Discovery reshuffle South Asia leadership\"",
+          "Person (unresolved): Nilesh Zaveri — in \"Paramount and Warner Bros. Discovery reshuffle South Asia leadership\"",
+          "Company (unresolved): Priyagold — in \"Kota consumer panel issues notices to brand ambassadors over the Priyagold row\"",
+          "Company (unresolved): Glam21 — in \"Glam21 makes weddings for everyone\"",
+          "Company (unresolved): La Pink — in \"La Pink pushes further into experiential marketing\"",
+          "Person (unresolved): Vedika Pinto — in \"U.S. Polo Assn. puts Vedika Pinto in winter fashion\"",
+          "Company (unresolved): Admatazz — in \"Admatazz takes Aadhar Housing Finance's social mandate\"",
+          "Company (unresolved): Aadhar Housing Finance — in \"Admatazz takes Aadhar Housing Finance's social mandate\"",
+          "Company (unresolved): Aditya Birla Health Insurance — in \"Aditya Birla Health Insurance names HyugaLife its nutrition partner\"",
+          "Company (unresolved): HyugaLife — in \"Aditya Birla Health Insurance names HyugaLife its nutrition partner\"",
+          "Company (unresolved): OSMO — in \"OSMO puts Renault's Duster Hybrid inside IGI airport\"",
+          "Company (unresolved): Hook Global — in \"RPSG's Hook Global reaches a million YouTube subscribers in a year\"",
+          "Company (unresolved): KidZ — in \"KidZ reaches 21 million unique viewers in India\"",
+          "Company (unresolved): BigTrunk Communications — in \"BigTrunk wins Wellness Forever's social mandate\"",
+          "Company (unresolved): Wellness Forever — in \"BigTrunk wins Wellness Forever's social mandate\"",
+          "Company (unresolved): Nawgati — in \"Nawgati signs Anubhav Singh Bassi and targets 25 million users\"",
+          "Person (unresolved): Anubhav Singh Bassi — in \"Nawgati signs Anubhav Singh Bassi and targets 25 million users\"",
+          "Company (unresolved): Miniklub — in \"Miniklub and Social Panga launch 'Parental Intelligence'\"",
+          "Company (unresolved): Social Panga — in \"Miniklub and Social Panga launch 'Parental Intelligence'\"",
+          "Company (unresolved): Verve Media — in \"Verve Media takes Highway Hub's social mandate\"",
+          "Company (unresolved): Highway Hub — in \"Verve Media takes Highway Hub's social mandate\"",
+          "Company (unresolved): neOwn — in \"neOwn launches a Young Voices Championship\"",
+          "Company (unresolved): CLEAR Premium Water — in \"CLEAR Premium Water signs Hrithik Roshan\"",
+          "Person (unresolved): Hrithik Roshan — in \"CLEAR Premium Water signs Hrithik Roshan\"",
+          "Person (unresolved): Salman Khan — in \"Rajasthan High Court stays the consumer case against Salman Khan over a Rajshree ad\"",
+          "Company (unresolved): Ludic — in \"JK Tyre and Ludic take motorsport style to the street\"",
+          "Person (unresolved): Kevin Pietersen — in \"Prime Video makes a Phulera tourism film with Kevin Pietersen\"",
+          "Person (unresolved): Les Binet — in \"Omnicom India launches Effectiveness Dialogues with Les Binet\"",
+          "Company (unresolved): Be Positive 24 — in \"Be Positive 24 takes Agency of the Year at the Pepper Awards\"",
+          "Person (unresolved): Josy Paul — in \"AAAI turns Colaba into a creative classroom\""
+        ],
+        "bucket2": [
+          "Company (unresolved): Kedaara Capital — in \"Kedaara Capital invests in Mosaic Wellness\"",
+          "Company (unresolved): Mosaic Wellness — in \"Kedaara Capital invests in Mosaic Wellness\"",
+          "Company (unresolved): Mygate — in \"Eternal completes its Mygate stake acquisition via an Adonmo share swap\"",
+          "Company (unresolved): Adonmo — in \"Eternal completes its Mygate stake acquisition via an Adonmo share swap\"",
+          "Company (unresolved): Infra.Market — in \"Shalimar Paints clears the exchange hurdle for its Infra.Market merger\"",
+          "Company (unresolved): Flo — in \"Flo enters telemedicine by acquiring Elektra Health\"",
+          "Company (unresolved): Elektra Health — in \"Flo enters telemedicine by acquiring Elektra Health\"",
+          "Company (unresolved): Foodlink F&B Holdings — in \"Foodlink F&B Holdings debuts on the BSE and NSE\"",
+          "Company (unresolved): Cosmix Wellness — in \"Marico raises its Cosmix Wellness stake to 80%\"",
+          "Company (unresolved): Mafatlal Industries — in \"Mafatlal Industries lists on the NSE\""
+        ],
+        "bucket3": [
+          "Company (unresolved): Aachi Malay Masala — in \"Aachi Malay Masala adds six products in Malaysia\"",
+          "Person (unresolved): Diljit Dosanjh — in \"Taco Bell brings its Global Taco Exchange to India with Diljit Dosanjh\"",
+          "Person (unresolved): Pavel Durov — in \"Telegram launches a News Feed for Premium users\"",
+          "Company (unresolved): Scratchpad — in \"Scratchpad launches Frst as a dedicated branding vertical\"",
+          "Company (unresolved): Rusk Media — in \"ZEE5 and Rusk Media add four reality shows to Free 5\"",
+          "Company (unresolved): Emmay Entertainment — in \"Emmay Entertainment and Dashverse will build AI-first content IPs\"",
+          "Company (unresolved): Dashverse — in \"Emmay Entertainment and Dashverse will build AI-first content IPs\"",
+          "Company (unresolved): DAVAT — in \"DAVAT extends its jeera soda line with a sugar-free variant\"",
+          "Company (unresolved): BULLET Microdrama — in \"BULLET Microdrama and ZEE5 return Mom Talks with Parineeti Chopra\"",
+          "Person (unresolved): Parineeti Chopra — in \"BULLET Microdrama and ZEE5 return Mom Talks with Parineeti Chopra\"",
+          "Company (unresolved): Pulpkey — in \"Pulpkey launches Crember for AI creator discovery\"",
+          "Company (unresolved): OneNative Studio — in \"OneNative Studio enters independent music with Beatchain\"",
+          "Company (unresolved): Beatchain — in \"OneNative Studio enters independent music with Beatchain\"",
+          "Company (unresolved): Acerpure — in \"Acerpure enters washing machines and expands air conditioners\"",
+          "Company (unresolved): Ricee — in \"Huma Qureshi co-founds cosmetics brand Riceē\"",
+          "Person (unresolved): Huma Qureshi — in \"Huma Qureshi co-founds cosmetics brand Riceē\""
+        ],
+        "bucket4": [
+          "Person (unresolved): Vinay Sarawagi — Chief Digital Officer at NDTV",
+          "Person (unresolved): Virat Khullar — Vice President – Marketing, PR & CSR at Hyundai Motor India",
+          "Person (unresolved): Arjun Pandyanathan — Head of Marketing – Tamil Nadu at Brigade Group",
+          "Person (unresolved): Drashti Thaker — Corporate Brand Custodian at Adani Group",
+          "Person (unresolved): Geetanjali Thakur — Associate Director, Integrated Marketing at PepsiCo India",
+          "Person (unresolved): Sudeshna Singh — Co-Founder and Chief Marketing Officer at ToneTag",
+          "Person (unresolved): Himaghna Dey Sarkar — Co-Founder and Chief Expansion Officer at ToneTag",
+          "Person (unresolved): Gourab Mitra — Chief Operations Officer at ToneTag",
+          "Person (unresolved): Abhishek Kumar Singh — Chief Product Officer at ToneTag",
+          "Person (unresolved): Rohit Bhagat — Executive Chair and Chief Executive Officer (effective late February 2027) at Flipkart Group",
+          "Person (unresolved): Shubhodip Pal — Global Chief Marketing and Partnerships Officer at ORN.com",
+          "Company (unresolved): ORN.com — re: Shubhodip Pal",
+          "Person (unresolved): Kiran Karthik — Senior Vice President at Zepto",
+          "Person (unresolved): Kapil Ojha — Senior Executive Creative Director at BBH",
+          "Person (unresolved): Manojkumar Chandrashekharan — Business Head at Thangamayil Jewellery",
+          "Company (unresolved): Thangamayil Jewellery — re: Manojkumar Chandrashekharan",
+          "Person (unresolved): Pankaj Gupta — Managing Director – India at CNH Industrial Capital",
+          "Company (unresolved): CNH Industrial Capital — re: Pankaj Gupta",
+          "Person (unresolved): Sonam Pradhan — Head of Media Strategy and Brand Communication at Reliance Consumer Products",
+          "Company (unresolved): Reliance Consumer Products — re: Sonam Pradhan",
+          "Person (unresolved): Sachin Budhraja — Chief Executive Officer, International Business Division at Dabur",
+          "Person (unresolved): Mohnish Sharma — Vice President – Influencer Marketing at PHD",
+          "Person (unresolved): Suvarna Nag — Business Head at flutrr",
+          "Company (unresolved): flutrr — re: Suvarna Nag",
+          "Person (unresolved): Anaswar Rajagopal — Senior Director, Marketing, APAC at Colgate-Palmolive India",
+          "Person (unresolved): Sunaina Manerker — General Manager at Hilton",
+          "Person (unresolved): Yee King Chew — Senior Vice President APAC, Supply Chain at Korber",
+          "Company (unresolved): Korber — re: Yee King Chew",
+          "Person (unresolved): Dr Shivkumar Pandey — Chief Executive Officer at AIShield",
+          "Company (unresolved): AIShield — re: Dr Shivkumar Pandey",
+          "Person (unresolved): Shailesh Waingankar — Departs Standard Chartered at Standard Chartered",
+          "Person (unresolved): Rahul Tyagi — Assistant Vice President – Signages at DLF"
+        ],
+        "bucket6": [
+          "Company (unresolved): India Biennale — in \"India Biennale opens across Delhi\"",
+          "Company (unresolved): Artie's Festival India — in \"Artie's Festival India returns to the NCPA for a 31st edition\"",
+          "Person (unresolved): Rinku Singh — in \"Inside the team behind Rinku Singh and Priya Saroj's Lucknow wedding\"",
+          "Person (unresolved): Priya Saroj — in \"Inside the team behind Rinku Singh and Priya Saroj's Lucknow wedding\"",
+          "Company (unresolved): Blenders Pride — in \"Blenders Pride Fashion Tour runs on 'Forever Blending, Forever Becoming'\"",
+          "Company (unresolved): The Real Van Gogh Immersive Experience — in \"The Real Van Gogh immersive experience returns to Mumbai\"",
+          "Person (unresolved): Akash Ambani — in \"JSW Motors launches with Akash Ambani and AP Dhillon\"",
+          "Person (unresolved): AP Dhillon — in \"JSW Motors launches with Akash Ambani and AP Dhillon\"",
+          "Company (unresolved): Kolkata Comic Con — in \"Kolkata Comic Con sets its 2027 return for March\"",
+          "Company (unresolved): Indian Super League — in \"MG ISL passes 120 million YouTube viewers in under two months\"",
+          "Company (unresolved): Indian Super League — in \"ISL reports reach doubling with Kerala leading watch time\"",
+          "Company (unresolved): Indian Racing Festival — in \"Navi Mumbai hosts Maharashtra's first night street race\"",
+          "Company (unresolved): Esports Foundation — in \"The Esports Foundation will expand to 100 clubs in 2027\"",
+          "Company (unresolved): Boiler Room — in \"Boiler Room and NPR Experiences take a Tomorrowland theme to Ahmedabad\"",
+          "Company (unresolved): NPR Experiences — in \"Boiler Room and NPR Experiences take a Tomorrowland theme to Ahmedabad\"",
+          "Company (unresolved): Mood Indigo — in \"Talwiinder headlines R&B Nite at Mood Indigo\"",
+          "Person (unresolved): Talwiinder — in \"Talwiinder headlines R&B Nite at Mood Indigo\"",
+          "Company (unresolved): NeoWiz — in \"NeoWiz executes HOABL's Ayodhya clubhouse inauguration\"",
+          "Company (unresolved): HOABL — in \"NeoWiz executes HOABL's Ayodhya clubhouse inauguration\"",
+          "Person (unresolved): Vaibhav Sooryavanshi — in \"PUMA signs Vaibhav Sooryavanshi to a multi-year deal\"",
+          "Person (unresolved): Ranbir Kapoor — in \"Lay's builds a Ranbir Kapoor-led consumer experience\"",
+          "Company (unresolved): Indian Racing Festival — in \"Adani Realty joins the Navi Mumbai Street Race as Luxury Living Partner\"",
+          "Company (unresolved): Pro Wrestling League — in \"Wrestlers draw big bids at the Pro Wrestling League auction\"",
+          "Company (unresolved): PCB — in \"The PCB and ECB sign a long-term collaboration for ILT20\"",
+          "Company (unresolved): ECB — in \"The PCB and ECB sign a long-term collaboration for ILT20\"",
+          "Company (unresolved): Yogasana Bharat — in \"Yogasana Bharat wins recognition as a national sports federation\"",
+          "Company (unresolved): BIG3 — in \"BIG3 will debut in Singapore in May 2027\"",
+          "Company (unresolved): RuPay — in \"Diljit Dosanjh brings the RuPay AURA tour to Mumbai's Mahalaxmi Racecourse\"",
+          "Person (unresolved): Diljit Dosanjh — in \"Diljit Dosanjh brings the RuPay AURA tour to Mumbai's Mahalaxmi Racecourse\"",
+          "Company (unresolved): TribeVibe Entertainment — in \"TribeVibe announces Aditya Gadhvi's four-city Gotilo tour for 2027\"",
+          "Person (unresolved): Aditya Gadhvi — in \"TribeVibe announces Aditya Gadhvi's four-city Gotilo tour for 2027\"",
+          "Company (unresolved): Mumbai Fringe — in \"Mumbai Fringe returns with twelve days of theatre and comedy\"",
+          "Company (unresolved): Bengaluru Torpedoes — in \"Decathlon takes a three-season kit deal with Bengaluru Torpedoes\""
+        ]
+      },
+      "week_start": "2026-11-30",
+      "week_end": "2026-12-07",
+      "updated_at": "2026-12-07T04:47:20.298896+00:00"
+    },
+    {
+      "bucket1": [
+        {
+          "industry": "Food, Beverage & FMCG",
           "headline": "Sanjay Dutt's The Glenwalk signs Sunny Leone and Tanuj Virwani",
           "description": "The Glenwalk launched a campaign bringing Sunny Leone and Tanuj Virwani together.",
           "why_important": "Celebrity-founded spirits brands have to build fame without advertising the product. The roster is the media plan, and the content is all that can carry it.",
@@ -34895,5 +38203,5 @@
       "bucket6": []
     }
   ],
-  "updated_at": "2026-11-30T04:48:07.041187+00:00"
+  "updated_at": "2026-12-07T04:47:20.300614+00:00"
 }
